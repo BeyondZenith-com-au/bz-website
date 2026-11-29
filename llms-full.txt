@@ -785,7 +785,7 @@ Commission, fees and GST Broking system Xero: one summary journal each day
 Operating costs, payroll, BAS Xero —
 Sales activity and follow-ups CRM Broking system: nothing, or a note on the client
 Emails and documents Broking system or your document store CRM: a link, not a copy
-Trust money stays in the broking system. Broking systems such as Steadfast INSIGHT and JAVLN Platform include trust accounting and bank reconciliation. Keep the trust ledger and the trust bank reconciliation there. If your accountant wants the trust balance in Xero for the balance sheet, send one summary journal to a trust bank account and a trust liability account, and do not reconcile trust in Xero. Check the design with your accountant or auditor, because client money has its own rules under Part 7.8 of the Corporations Act.
+Trust money stays in the broking system. Broking systems such as JAVLN Platform include trust accounting and bank reconciliation. Keep the trust ledger and the trust bank reconciliation there. If your accountant wants the trust balance in Xero for the balance sheet, send one summary journal to a trust bank account and a trust liability account, and do not reconcile trust in Xero. Check the design with your accountant or auditor, because client money has its own rules under Part 7.8 of the Corporations Act.
 ## Three ways to connect
 ### 1. A ready-made connector or automation tool
 For example a marketplace add-on, or a tool such as Zapier or Make.
@@ -803,8 +803,8 @@ A small integration service, in your own cloud account, reads from the broking s
 - Good for: daily journals, client sync, collections and cash-flow reports, and anything you want to automate later with AI.
 - Watch for: API access. Ask your broking system vendor early what they allow, and what security checks they need.
 ## What moves the effort
-- Access to the broking system. This differs a lot between systems. JAVLN publishes its API documentation on a public developer portal. Steadfast offers an INSIGHT API, and it is moving partners to an API marketplace with security checks. WinBEAT interfaces with most industry providers. Ask your vendor what applies to you.
-- Platform changes. INSIGHT is becoming Steadfast Apps. Steadfast says existing API integrations are not affected at this stage. Design the integration so that the connection to the broking system is one small part you can change.
+- Access to the broking system. This differs a lot between systems. JAVLN publishes its API documentation on a public developer portal. Steadfast offers an INSIGHT API, and its new full API will be available through a new API marketplace. WinBEAT interfaces with most industry providers. Ask your vendor what applies to you.
+- Platform changes. INSIGHT is becoming Steadfast Apps. Steadfast says some existing API integrations may need to be reviewed and updated, and it recommends waiting for its new API before you change an integration. Design the integration so that the connection to the broking system is one small part you can change.
 - Xero’s limits. Xero allows 60 API calls a minute and 5,000 a day for each organisation. Send summaries, not every transaction.
 - The state of your data. Duplicate clients and different spellings across systems must be matched first.
 - Who signs off. Every journal that reaches Xero needs an owner who checks it, at least for the first months.
@@ -818,7 +818,7 @@ Usually yes, through the vendor’s API or a scheduled report. Each vendor contr
 ### Does our trust account move to Xero?
 No. Keep the trust ledger and the trust reconciliation in your broking system. Xero receives your commission, fees and GST as a summary journal, and, if your accountant wants it, the trust balance as one summary line.
 ### What happens when INSIGHT becomes Steadfast Apps?
-Steadfast says existing API integrations are not affected at this stage. We keep the broking-system connection small and separate, so a change affects one part only.
+Steadfast says some existing API integrations may need to be reviewed and updated, and it recommends waiting for its new API before you change an integration. We keep the broking-system connection small and separate, so a change affects one part only.
 ### Do we need to replace our CRM?
 Usually not. The CRM gets a read copy of each client from the broking system, so your team sees the same details everywhere.
 ### Is Zapier or Make enough?
