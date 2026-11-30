@@ -98,7 +98,7 @@
           "name": "What happens when INSIGHT becomes Steadfast Apps?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Steadfast says existing API integrations are not affected at this stage. We keep the broking-system connection small and separate, so a change affects one part only."
+            "text": "Steadfast says some existing API integrations may need to be reviewed and updated, and it recommends waiting for its new API before you change an integration. We keep the broking-system connection small and separate, so a change affects one part only."
           }
         },
         {
@@ -224,7 +224,7 @@
 </tr>
 </tbody>
 </table>
-<p><strong>Trust money stays in the broking system.</strong> Broking systems such as Steadfast INSIGHT and JAVLN Platform include trust accounting and bank reconciliation. Keep the trust ledger and the trust bank reconciliation there. If your accountant wants the trust balance in Xero for the balance sheet, send one summary journal to a trust bank account and a trust liability account, and do not reconcile trust in Xero. Check the design with your accountant or auditor, because client money has its own rules under Part 7.8 of the Corporations Act.</p>
+<p><strong>Trust money stays in the broking system.</strong> Broking systems such as JAVLN Platform include trust accounting and bank reconciliation. Keep the trust ledger and the trust bank reconciliation there. If your accountant wants the trust balance in Xero for the balance sheet, send one summary journal to a trust bank account and a trust liability account, and do not reconcile trust in Xero. Check the design with your accountant or auditor, because client money has its own rules under Part 7.8 of the Corporations Act.</p>
 <h2 id="three-ways-to-connect">Three ways to connect</h2>
 <h3>1. A ready-made connector or automation tool</h3>
 <p>For example a marketplace add-on, or a tool such as Zapier or Make.</p>
@@ -249,8 +249,8 @@
 </ul>
 <h2 id="what-moves-the-effort">What moves the effort</h2>
 <ol>
-<li><strong>Access to the broking system.</strong> This differs a lot between systems. JAVLN publishes its API documentation on a public developer portal. Steadfast offers an INSIGHT API, and it is moving partners to an API marketplace with security checks. WinBEAT interfaces with most industry providers. Ask your vendor what applies to you.</li>
-<li><strong>Platform changes.</strong> INSIGHT is becoming Steadfast Apps. Steadfast says existing API integrations are not affected at this stage. Design the integration so that the connection to the broking system is one small part you can change.</li>
+<li><strong>Access to the broking system.</strong> This differs a lot between systems. JAVLN publishes its API documentation on a public developer portal. Steadfast offers an INSIGHT API, and its new full API will be available through a new API marketplace. WinBEAT interfaces with most industry providers. Ask your vendor what applies to you.</li>
+<li><strong>Platform changes.</strong> INSIGHT is becoming Steadfast Apps. Steadfast says some existing API integrations may need to be reviewed and updated, and it recommends waiting for its new API before you change an integration. Design the integration so that the connection to the broking system is one small part you can change.</li>
 <li><strong>Xero’s limits.</strong> Xero allows 60 API calls a minute and 5,000 a day for each organisation. Send summaries, not every transaction.</li>
 <li><strong>The state of your data.</strong> Duplicate clients and different spellings across systems must be matched first.</li>
 <li><strong>Who signs off.</strong> Every journal that reaches Xero needs an owner who checks it, at least for the first months.</li>
@@ -267,13 +267,13 @@
 <h3>Does our trust account move to Xero?</h3>
 <p>No. Keep the trust ledger and the trust reconciliation in your broking system. Xero receives your commission, fees and GST as a summary journal, and, if your accountant wants it, the trust balance as one summary line.</p>
 <h3>What happens when INSIGHT becomes Steadfast Apps?</h3>
-<p>Steadfast says existing API integrations are not affected at this stage. We keep the broking-system connection small and separate, so a change affects one part only.</p>
+<p>Steadfast says some existing API integrations may need to be reviewed and updated, and it recommends waiting for its new API before you change an integration. We keep the broking-system connection small and separate, so a change affects one part only.</p>
 <h3>Do we need to replace our CRM?</h3>
 <p>Usually not. The CRM gets a read copy of each client from the broking system, so your team sees the same details everywhere.</p>
 <h3>Is Zapier or Make enough?</h3>
 <p>For simple, low-risk flows, yes. For money and client data, use a connection that checks each step, logs it, and alerts a person when something fails.</p>
 <p>Want to see what your systems can share? <a href="/#contact">Talk to us</a>. See also <a href="/insights/broker-system-cost-australia/">what a broker system costs</a> and <a href="/services/data-platforms/">data and integration platforms</a>.</p>
-<p class="prose__sources"><strong>Sources:</strong> <a href="https://insightsteadfasttechnologiesfreshdesk.freshdesk.com/support/solutions/articles/51000512892-insight-your-trusted-broking-platform" rel="noopener">Steadfast Technologies, “INSIGHT: Your Trusted Broking Platform”</a>; <a href="https://insightsteadfasttechnologiesfreshdesk.freshdesk.com/support/solutions/articles/51000491353-steadfast-apps-faqs" rel="noopener">Steadfast Technologies, “Steadfast Apps FAQs”</a>; <a href="https://www.ebix.com.au/winbeat/" rel="noopener">Ebix Australia, WinBEAT</a>; <a href="https://developer.javln.com/" rel="noopener">JAVLN Developer Portal</a>; <a href="https://javln.com/platform/financial-management" rel="noopener">JAVLN, “Trust accounting and financial management for insurance brokers”</a>; <a href="https://developer.xero.com/faq/limits" rel="noopener">Xero Developer, “Limits”</a>; Corporations Act 2001, Part 7.8 (general reference).</p>
+<p class="prose__sources"><strong>Sources:</strong> <a href="https://insightsteadfasttechnologiesfreshdesk.freshdesk.com/support/solutions/articles/51000491353-steadfast-apps-faqs" rel="noopener">Steadfast Technologies, “Steadfast Apps FAQs”</a>; <a href="https://www.ebix.com.au/winbeat/" rel="noopener">Ebix Australia, WinBEAT</a>; <a href="https://developer.javln.com/" rel="noopener">JAVLN Developer Portal</a>; <a href="https://javln.com/platform/financial-management" rel="noopener">JAVLN, “Trust accounting and financial management for insurance brokers”</a>; <a href="https://developer.xero.com/faq/limits" rel="noopener">Xero Developer, “Limits”</a>; Corporations Act 2001, Part 7.8 (general reference).</p>
     <div id="author"><aside class="author" aria-label="About the author">
       <img src="/anastas-192.jpg" alt="Anastas Manojlovski" width="96" height="120" loading="lazy" decoding="async">
       <div><p class="author__name">Anastas Manojlovski</p><p>Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.</p><p><a class="link" href="https://www.linkedin.com/in/anastasm" rel="noopener">Anastas on LinkedIn</a></p></div>
@@ -293,7 +293,7 @@
     <p><b>Beyond Zenith Software Pty Ltd</b>ABN 54 654 970 091<br>Melbourne, Australia</p>
     <p><b>Services</b><a href="/services/delivery-teams/">Delivery teams</a><br><a href="/services/data-platforms/">Data and integration platforms</a><br><a href="/services/technical-advisory/">Technical advisory</a><br><a href="/services/ai-consulting/">AI consulting</a><br><a href="/services/claude-readiness-review/">Claude readiness review</a></p>
     <p><b>Pages</b><a href="/#how">How we work</a><br><a href="/#about">About</a><br><a href="/insights/">Insights</a><br><a href="/faq/">FAQ</a><br><a href="/careers/">Careers</a><br><a href="/industries/government/">Government agencies</a><br><a href="/industries/health/">Health</a><br><a href="/industries/local-government/">Local government</a><br><a href="/industries/insurance/">Insurance</a><br><a href="/industries/financial-services/">Financial services</a><br><a href="/industries/freight-and-logistics/">Freight and logistics</a><br><a href="/privacy">Privacy</a></p>
-    <p><b>Contact</b><a href="/#contact">Start a conversation</a><br><a href="https://www.linkedin.com/in/anastasm" rel="noopener">LinkedIn</a></p>
+    <p><b>Contact</b><a href="/#contact">Start a conversation</a><br><a href="https://www.linkedin.com/company/beyond-zenith" rel="noopener">LinkedIn</a></p>
   </div>
   <div class="foot__legal"><span>© 2026 Beyond Zenith Software Pty Ltd</span><span><a href="/privacy">Privacy</a></span></div>
 </footer>
