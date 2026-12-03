@@ -257,7 +257,7 @@ main:focus { outline: none; }
 .s-head--paper .button:hover { background: var(--night); color: var(--ink); }
 .s-head--paper { position: relative; min-height: 100svh; display: flex; flex-direction: column; }
 /* Phone and tablet: text first, then the art fills the rest of the first screen. */
-.s-art { position: relative; flex: 1 1 auto; min-height: 180px; margin: clamp(16px, 3vw, 40px) var(--margin) 0; }
+.s-art { position: relative; flex: 1 1 auto; min-height: 140px; margin: clamp(16px, 3vw, 40px) var(--margin) 0; }
 @media (min-width: 1001px) {
   /* Desktop: text on the left half, art on the right half; they never share space. */
   .s-head--paper { justify-content: center; }
