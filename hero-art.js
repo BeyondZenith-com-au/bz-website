@@ -1,5 +1,7 @@
 // Sector hero art: an abstract field of solid blocks on a light ground, with one amber block.
 // Drawn on a canvas. The blocks rise into place once, then move with a slow wave.
+// On a device with a mouse, the blocks near the pointer rise, the field leans a little towards it,
+// and the amber block brightens when the pointer is near. Phones and reduced motion: no pointer effect.
 // Reduced motion: the settled picture only. Each sector sets its own layout in SCENES.
 (() => {
   const canvas = document.querySelector('canvas[data-art]');
@@ -39,23 +41,57 @@
     pts.forEach((p, n) => (n ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y)));
     ctx.closePath(); ctx.fill();
   };
-  const block = (x, y, z, star) => {
+  const block = (x, y, z, star, glow = 0) => {
     const g = 0.1, X = x + 1 - g, Y = y + 1 - g, x0 = x + g, y0 = y + g;
     quad([P(x0, Y, 0), P(X, Y, 0), P(X, Y, z), P(x0, Y, z)], star ? COLOURS.starLeft : COLOURS.left);
     quad([P(X, y0, 0), P(X, Y, 0), P(X, Y, z), P(X, y0, z)], star ? COLOURS.starRight : COLOURS.right);
-    quad([P(x0, y0, z), P(X, y0, z), P(X, Y, z), P(x0, Y, z)], star ? COLOURS.starTop : COLOURS.top);
+    quad([P(x0, y0, z), P(X, y0, z), P(X, Y, z), P(x0, Y, z)], star ? (glow > 0.02 ? mix(COLOURS.starTop, '#ffe2a3', glow) : COLOURS.starTop) : COLOURS.top);
   };
   const easeOut = (x) => 1 - Math.pow(1 - x, 3);
+  const mix = (a, b, f) => {
+    const n = (c) => [1, 3, 5].map((k) => parseInt(c.slice(k, k + 2), 16));
+    const A = n(a), B = n(b);
+    return `rgb(${A.map((v, k) => Math.round(v + (B[k] - v) * f)).join(',')})`;
+  };
+
+  // Pointer state (mouse only). px, py: pointer in canvas pixels; on: the pointer is over the hero.
+  const pointer = { px: 0, py: 0, on: false, lean: 0, leanY: 0, near: 0 };
+  const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches && !reduce;
+  if (fine) {
+    const zone = canvas.closest('.s-head') || canvas;
+    zone.addEventListener('pointermove', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      const box = canvas.getBoundingClientRect();
+      pointer.px = e.clientX - box.left; pointer.py = e.clientY - box.top; pointer.on = true;
+    });
+    zone.addEventListener('pointerleave', () => { pointer.on = false; });
+  }
 
   const draw = (t) => {
     ctx.clearRect(0, 0, w, h);
+    // The field leans up to about half a block towards the pointer, eased.
+    const tx = pointer.on ? (pointer.px / w - 0.5) : 0, ty = pointer.on ? (pointer.py / h - 0.5) : 0;
+    pointer.lean += (tx - pointer.lean) * 0.06; pointer.leanY += (ty - pointer.leanY) * 0.06;
+    const baseX = ox, baseY = oy;
+    ox = baseX + pointer.lean * unit * 0.9; oy = baseY + pointer.leanY * unit * 0.5;
+    const reach = unit * 2.2;
     cells.forEach((cell) => {
       const delay = (cell.i + cell.j) * 0.06 + (cell.star ? 0.5 : 0);
       const rise = easeOut(Math.max(0, Math.min(1, (t - delay) / 1.4)));
       const wave = cell.star || reduce ? 0 : 0.18 * Math.sin(t * 0.6 - cell.i * 0.45 - cell.j * 0.3) * rise;
-      const z = Math.max(0.06, (cell.base + wave) * rise);
-      block(cell.i, cell.j, z, cell.star);
+      // Lift: blocks whose top is near the pointer rise, and settle back when it moves away.
+      let target = 0;
+      if (pointer.on) {
+        const top = P(cell.i + 0.5, cell.j + 0.5, cell.base);
+        const d = Math.hypot(top.x - pointer.px, top.y - pointer.py);
+        target = Math.exp(-(d * d) / (2 * reach * reach)) * (cell.star ? 0.6 : 0.9);
+      }
+      cell.lift = (cell.lift || 0) + (target - (cell.lift || 0)) * 0.1;
+      if (cell.star) pointer.near += ((target > 0.15 ? 1 : 0) - pointer.near) * 0.08;
+      const z = Math.max(0.06, (cell.base + wave + cell.lift) * rise);
+      block(cell.i, cell.j, z, cell.star, cell.star ? pointer.near : 0);
     });
+    ox = baseX; oy = baseY;
   };
 
   let start = 0, raf = 0, visible = true;
