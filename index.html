@@ -381,8 +381,13 @@ button.button { border: 0; border-radius: 0; font-family: inherit; cursor: point
   .dotless::after { opacity: 0; transform: translateY(0.7em); animation: dot-rise 1800ms var(--ease-expo) 1100ms forwards; }
   .hero [data-load] { opacity: 0; transform: translateY(16px); animation: rise 800ms var(--ease-out) forwards; animation-delay: var(--d); }
   .bar { animation: fade 900ms ease 300ms both; }
+  /* Replay: when the name or the copy leaves the screen it resets; when it comes back it plays again, faster. */
+  .hero__name.is-gone .ch, .hero__name.is-gone .dotless::after, .hero__copy.is-gone [data-load] { animation: none; opacity: 0; }
+  .hero__name.is-again .ch { animation-delay: calc(var(--c) * 45ms); }
+  .hero__name.is-again .dotless::after { animation-delay: 700ms; }
+  .hero__copy.is-again [data-load] { animation-delay: calc(var(--d) - 450ms); }
 
-  /* Scroll entrances, once. */
+  /* Scroll entrances: they play again each time the content comes back into view (site.js). */
   .js [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity 800ms var(--ease-out), transform 1000ms var(--ease-expo); transition-delay: calc(var(--n, 0) * 90ms); }
   .js [data-reveal].is-in { opacity: 1; transform: none; }
   .js .band img { clip-path: inset(0 0 100% 0); transition: clip-path 1300ms var(--ease-in-out); }
@@ -394,7 +399,7 @@ button.button { border: 0; border-radius: 0; font-family: inherit; cursor: point
   .js .mail.is-in .line > span { transform: none; }
 
   /* How we work: once the list is in view, the four dots climb in turn, the last one to the top,
-     and each step lights as its dot arrives. It plays once and rests on the finished picture. */
+     and each step lights as its dot arrives. It plays again each time the list comes back into view. */
   .js .rise:not(.is-in) .rise__dot { opacity: 0; }
   .js .rise:not(.is-in) h3 { color: var(--soft); }
   .js .rise.is-in .rise__dot { animation: climb 1600ms var(--ease-expo) both; animation-delay: calc(var(--n, 0) * 350ms); }
@@ -452,7 +457,7 @@ button.button { border: 0; border-radius: 0; font-family: inherit; cursor: point
     <div class="hero__top">
       <div class="hero__copy">
         <h1 class="hero__claim" data-load style="--d:500ms">Grow the business, not the headcount.</h1>
-        <p class="hero__lede" data-load style="--d:620ms">Software, data and AI that remove the manual work from regulated businesses: financial services, insurance, health, government, and freight and logistics. Built by an Australian-led team that you keep, on code that you own.</p>
+        <p class="hero__lede" data-load style="--d:620ms">Software, data and AI that remove the manual work from regulated businesses: financial services, insurance, health, government, local councils, freight and logistics.</p>
         <a class="button" data-load style="--d:740ms" href="#contact">Start a conversation</a>
       </div>
     </div>

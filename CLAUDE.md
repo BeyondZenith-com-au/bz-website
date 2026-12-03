@@ -50,7 +50,7 @@ repo. This file is how they stay in step. Read `README.md` for the file layout.
 - The footer holds facts only: company name, ABN, city, links, the year. No sign-off lines.
 - The home Contact heading uses `--step-display` (Anastas approved, 20 Nov 2026), like the other section headings.
 - No icons, arrows or chevrons. Write the word ("Menu", "Contact").
-- Motion is slow and settles, one time only. Respect `prefers-reduced-motion`.
+- Motion is slow and settles. On the home page, entrances and the hero name play again each time they come back into view (Anastas, 3 Dec 2026). Respect `prefers-reduced-motion`: then they play once.
 - **Reuse the existing classes.** Inner pages: `s-head`, `crumbs`, `lede`, `byline`, `actions`, `s-band`,
   `s-sec`, `s-body`, `points`, `steps`, `others`, `s-contact`, `prose`, `posts`. Copy the head, nav, menu
   and footer from an existing page. Add CSS only when no class fits, and put it in `css/page.css`
