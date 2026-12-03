@@ -12,6 +12,16 @@
   const SCENES = {
     // Freight: long, low lanes that rise towards one point, like a route to its destination.
     freight: { cols: 9, rows: 7, star: [6, 3], height: (i, j, c, r) => 0.2 + 2.2 * Math.pow(Math.sin(Math.PI * (i + 0.5) / c) * Math.sin(Math.PI * (j + 0.5) / r), 2) },
+    // Insurance: layers stacked in order, one layer rising above the rest.
+    insurance: { cols: 8, rows: 7, star: [5, 3], height: (i, j) => 0.4 + 0.3 * j },
+    // Financial services: an exact grid of equal columns, one taller.
+    'financial-services': { cols: 7, rows: 7, star: [4, 3], height: () => 1.1 },
+    // Health: a calm, low field with one block in the centre.
+    health: { cols: 7, rows: 7, star: [3, 3], height: () => 0.35 },
+    // Government: steps going up, one after another.
+    government: { cols: 7, rows: 6, star: [5, 3], height: (i) => 0.4 + 0.4 * i },
+    // Local councils: blocks like city streets, with low gaps between them.
+    'local-government': { cols: 9, rows: 8, star: [4, 3], height: (i, j) => (i % 3 === 2 || j % 3 === 2) ? 0.12 : 0.8 + 1.4 * (((i * 7 + j * 13) % 5) / 4) },
   };
   const scene = SCENES[canvas.dataset.art] || SCENES.freight;
   const COLOURS = { top: '#1f3447', left: '#0b1520', right: '#142536', starTop: '#f2b544', starLeft: '#c98d1e', starRight: '#e3a636' };
