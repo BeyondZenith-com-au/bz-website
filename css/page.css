@@ -243,3 +243,25 @@ main:focus { outline: none; }
 .s-body .list li { margin: 0 0 8px; }
 .s-body .list li::marker { color: var(--dim); }
 .s-head .byline { margin: 0 0 28px; }
+
+/* ---------- Sector hero on paper (test, 3 Dec 2026) ----------
+   A light head with big type and an abstract block field (hero-art.js), one amber block.
+   The practical motion band moves to the middle of the page (.s-work). */
+.s-head--paper { background: var(--paper); color: var(--night); padding-bottom: clamp(32px, 4vw, 56px); }
+.s-head--paper .crumbs, .s-head--paper .crumbs a { color: var(--paper-soft); }
+.s-head--paper .crumbs a:hover { color: var(--night); }
+.s-head--paper h1 { font-weight: 600; font-size: clamp(48px, 7.4vw, 120px); letter-spacing: -0.06em; line-height: 0.92; max-width: 13ch; grid-column: 1 / -1; }
+.s-head--paper .lede { color: var(--paper-soft); }
+.s-head--paper .link { color: var(--night); }
+.s-head--paper :focus-visible { outline-color: var(--night); }
+.s-head--paper .button:hover { background: var(--night); color: var(--ink); }
+.s-head--paper { position: relative; }
+.s-art { position: relative; margin: clamp(24px, 3vw, 48px) var(--margin) 0; aspect-ratio: 4 / 3; }
+@media (min-width: 1001px) {
+  .s-head--paper .grid > * { grid-column: 1 / 8; }
+  .s-head--paper h1 { font-size: clamp(48px, 6vw, 104px); }
+  .s-art { position: absolute; right: var(--margin); top: calc(96px + 2vh); bottom: clamp(32px, 4vw, 56px); width: 46%; margin: 0; aspect-ratio: auto; }
+}
+.s-art canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.s-work { padding-top: var(--section); }
+.s-work .s-band { margin-top: 0; }

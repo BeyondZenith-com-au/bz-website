@@ -133,14 +133,14 @@
 </div>
 
 <main id="main" tabindex="-1">
-  <header class="s-head">
+  <header class="s-head s-head--paper">
     <div class="grid">
       <p class="crumbs"><a href="/">Home</a> / <span aria-current="page">Freight and logistics</span></p>
       <h1>Software for freight and logistics</h1>
       <p class="lede">Freight platforms must run every day, and a bad release costs real money. We build and maintain freight software, and we release changes with care.</p>
       <div class="actions"><a class="button" href="/#contact">Start a conversation</a><a class="link" href="mailto:hello@beyondzenith.com.au?subject=Enquiry%20from%20beyondzenith.com.au">Email hello@beyondzenith.com.au</a></div>
     </div>
-    <figure class="s-band"><video src="/art/freight.mp4" poster="/art/freight.jpg" width="1280" height="720" autoplay muted loop playsinline preload="metadata" data-motion aria-label="A change ticket passes five checks, one by one, and then goes to production."></video></figure>
+    <div class="s-art"><canvas data-art="freight" aria-hidden="true"></canvas></div>
   </header>
 
   <section class="s-sec" aria-labelledby="see-h">
@@ -154,6 +154,9 @@
       <h2 id="build-h">What we build</h2>
       <div class="s-body"><ul class="points"><li><h3>A safe release process</h3><p>Each change gets a risk rating, a peer review and a test in a sandbox before it goes live.</p></li><li><h3>Cloud security fixes</h3><p>We review your AWS set-up and fix the findings in order of risk.</p></li><li><h3>Customer onboarding tools</h3><p>Rates, lanes and accounts loaded from your customers’ files, and checked by a person.</p></li><li><h3>Quoting and rate data</h3><p>Your rate tables and rules in one place, ready for automation and AI.</p></li><li><h3>Integrations</h3><p>Connections to warehouse systems, carriers, customers and accounting systems: APIs where they exist, and files such as EDI where they do not.</p></li><li><h3>Transport management features</h3><p>Booking, tracking, labels and proof of delivery added to the platform you have, so you do not have to buy a new transport management system.</p></li></ul></div>
     </div>
+  </section>
+  <section class="s-work" aria-label="How a change goes live">
+    <figure class="s-band"><video src="/art/freight.mp4" poster="/art/freight.jpg" width="1280" height="720" autoplay muted loop playsinline preload="metadata" data-motion aria-label="A change ticket passes five checks, one by one, and then goes to production."></video></figure>
   </section>
   <section class="s-sec" aria-labelledby="runs-h">
     <div class="grid">
@@ -198,5 +201,6 @@
   <div class="foot__legal"><span>© 2026 Beyond Zenith Software Pty Ltd</span><span><a href="/privacy">Privacy</a></span></div>
 </footer>
 <script src="/site.js" defer></script>
+<script src="/hero-art.js" defer></script>
 </body>
 </html>
