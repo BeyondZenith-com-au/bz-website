@@ -1,6 +1,6 @@
 // Sector hero art: an abstract field of solid blocks on a light ground, with one amber block.
 // Drawn on a canvas. The blocks rise into place once, then move with a slow wave.
-// On a device with a mouse, the blocks near the pointer rise, the field leans a little towards it,
+// On a device with a mouse, the blocks near the pointer rise (the field itself stays still),
 // and the amber block brightens when the pointer is near. Phones and reduced motion: no pointer effect.
 // Reduced motion: the settled picture only. Each sector sets its own layout in SCENES.
 (() => {
@@ -29,7 +29,7 @@
       cells.push({ i, j, base: isStar ? 3.2 : scene.height(i, j, c, r), star: isStar });
     }
     cells.sort((a, b) => (a.i + a.j) - (b.i + b.j));
-    const span = c + r, zMax = 3.4;
+    const span = c + r, zMax = 4.4;
     unit = Math.min((w * 0.9) / span, (h * 0.86) / (span * 0.5 + zMax * 0.8));
     ox = (w - span * unit) / 2 + r * unit;
     oy = (h - (span * unit * 0.5 + zMax * unit * 0.8)) / 2 + zMax * unit * 0.8;
@@ -55,7 +55,7 @@
   };
 
   // Pointer state (mouse only). px, py: pointer in canvas pixels; on: the pointer is over the hero.
-  const pointer = { px: 0, py: 0, on: false, lean: 0, leanY: 0, near: 0 };
+  const pointer = { px: 0, py: 0, on: false, near: 0 };
   const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches && !reduce;
   if (fine) {
     const zone = canvas.closest('.s-head') || canvas;
@@ -69,12 +69,7 @@
 
   const draw = (t) => {
     ctx.clearRect(0, 0, w, h);
-    // The field leans up to about half a block towards the pointer, eased.
-    const tx = pointer.on ? (pointer.px / w - 0.5) : 0, ty = pointer.on ? (pointer.py / h - 0.5) : 0;
-    pointer.lean += (tx - pointer.lean) * 0.06; pointer.leanY += (ty - pointer.leanY) * 0.06;
-    const baseX = ox, baseY = oy;
-    ox = baseX + pointer.lean * unit * 0.9; oy = baseY + pointer.leanY * unit * 0.5;
-    const reach = unit * 2.2;
+    const reach = unit * 2.4;
     cells.forEach((cell) => {
       const delay = (cell.i + cell.j) * 0.06 + (cell.star ? 0.5 : 0);
       const rise = easeOut(Math.max(0, Math.min(1, (t - delay) / 1.4)));
@@ -84,14 +79,13 @@
       if (pointer.on) {
         const top = P(cell.i + 0.5, cell.j + 0.5, cell.base);
         const d = Math.hypot(top.x - pointer.px, top.y - pointer.py);
-        target = Math.exp(-(d * d) / (2 * reach * reach)) * (cell.star ? 0.6 : 0.9);
+        target = Math.exp(-(d * d) / (2 * reach * reach)) * (cell.star ? 0.8 : 1.9);
       }
       cell.lift = (cell.lift || 0) + (target - (cell.lift || 0)) * 0.1;
       if (cell.star) pointer.near += ((target > 0.15 ? 1 : 0) - pointer.near) * 0.08;
       const z = Math.max(0.06, (cell.base + wave + cell.lift) * rise);
       block(cell.i, cell.j, z, cell.star, cell.star ? pointer.near : 0);
     });
-    ox = baseX; oy = baseY;
   };
 
   let start = 0, raf = 0, visible = true;
