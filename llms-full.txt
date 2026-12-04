@@ -790,6 +790,9 @@ Home / Insights
 # Articles and talks
 Notes from our talks, and articles on shipping software, data and AI that reach production.
 ## Latest
+Data · 4 December 2026
+### Australian broking systems in 2026: the market and the platforms
+Broker share of general insurance, the main broking systems, where each runs and how it connects. Every figure has a source.
 Article · 26 November 2026
 ### AI for claims and renewals in a brokerage: what to build first, and how to keep client data safe
 Three places to start (claims emails, renewals, certificates), what it costs, and five rules to keep client data safe, including the privacy policy change from 10 December 2026.
@@ -1024,6 +1027,74 @@ Anastas Manojlovski
 Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
 Anastas on LinkedIn
 ## Tell us about your inbox.
+A few lines are enough. We’ll come back with questions, or a time to talk.
+Start a conversationhello@beyondzenith.com.au
+
+---
+
+URL: https://beyondzenith.com.au/insights/australian-broking-systems-2026/
+Title: Australian broking systems in 2026: the data · Beyond Zenith
+
+Home / Insights / Australian broking systems 2026
+# Australian broking systems in 2026: the market and the platforms
+The numbers behind the broker channel, and what each main broking system says in public about where it runs and how it connects. Every figure has a source.
+By Anastas Manojlovski · 4 December 2026 · Data checked 4 December 2026
+Short answer. Brokers placed AU$35.6 billion of general insurance premium in the year to 30 June 2025. That is 46% of the AU$77.9 billion market. Most of that premium runs through a small number of broking systems. Two of the largest are changing: Steadfast’s INSIGHT becomes Steadfast Apps, and Ebix’s cloud system WinBEAT NEXT has external APIs “on the roadmap”. If your brokerage plans an integration in 2027, ask your vendor about API access first.
+## Key figures
+- AU$35.6 billion of general insurance gross written premium went through brokers in the year to 30 June 2025 (NIBA, 2026).
+- 46% of all general insurance written in Australia went through brokers in the same year (NIBA, 2026).
+- 78% of brokerages hold their own Australian financial services licence (NIBA, 2026).
+- 44% of broker clients are small and medium businesses (NIBA, 2026).
+- 292 brokerages in Australia are in the Steadfast network (Steadfast FY26 results, August 2026).
+- Over 7,000 daily users work on Steadfast’s INSIGHT platform (Insurance Business, August 2024).
+- Over 350 businesses and over 6,800 users work on Ebix’s WinBEAT (Ebix Australia, vendor figure).
+## The broker channel in numbers
+MeasureFigurePeriodSource
+General insurance premium placed by brokersAU$35.6 billionYear to 30 June 2025NIBA, Data to Direction
+Total general insurance marketAU$77.9 billionYear to 30 June 2025NIBA, Data to Direction
+Broker share of general insurance46%Year to 30 June 2025NIBA, Data to Direction
+Intermediaries that placed business with APRA-authorised general insurers622June 2025NIBA report, as reported by Insurance Business
+NIBA members (brokers and authorised representatives)14,2642025NIBA report, as reported by Insurance Business
+Share of the broker channel managed by NIBA members96%Year to 30 June 2025NIBA report, as reported by Insurance Business
+Share of brokered premium: Steadfast Group, Marsh, Aon Risk Services34%, 20%, 13%Year to 30 June 2025NIBA report, as reported by Insurance Business
+Brokerages that hold their own AFSL78%2026 surveyNIBA, Data to Direction
+Broker clients that are SMEs44%2026 surveyNIBA, Data to Direction
+Steadfast network brokerages in Australia292 (of 419 in total)FY26Steadfast FY26 results, as reported by Insurance Business
+Three groups place two thirds of brokered premium. The rest is spread across hundreds of smaller firms, and most of them own their licence. For these firms, the broking system is the core of the business: clients, policies, trust money and commission all live there.
+## The main broking systems
+This table uses only what each vendor says in public. “Not stated” means we did not find it on the vendor’s public pages.
+SystemVendorWhere it runsPublished scaleIntegration route (public statement)
+WinBEATEbix AustraliaOn-premisesOver 350 businesses, over 6,800 users“Interfaces with most industry providers.” No API on the product page.
+WinBEAT NEXTEbix AustraliaCloud, managed by EbixNot statedDirect link to Sunrise Exchange. “External API integrations are also on the roadmap.”
+CBS, eGlobal, EvolutionEbix AustraliaNot statedEbix partner page: “over 80% of insurance brokers in Australia use an Ebix broking system” (vendor claim)Not stated
+INSIGHT, becoming Steadfast AppsSteadfast TechnologiesCloudOver 7,000 daily users (2024)API access will change. A new full API comes at the end of all phases, through a new marketplace.
+JAVLN PlatformJAVLN (Auckland, with a Melbourne office)Cloud-native“Thousands of insurance professionals” across Asia-PacificPublic developer portal with an API reference. “Productised API integrations.”
+iBAISBAIS Group (Pymble, NSW)Not statedNot statedNot stated
+Two things stand out. First, only one vendor in this table publishes API documentation in the open. Second, the two largest platforms both have their API story in transition.
+## What changes in 2027
+- Steadfast Apps. Steadfast says migrations onto Steadfast Apps begin in February 2027, and a new named-user licence model starts on 1 July 2027. It also says there will be changes to API access, and it recommends waiting for the new API before you change an integration. Steadfast has not told external integration vendors directly.
+- WinBEAT NEXT. Ebix lists external API integrations as a roadmap item. Until then, integration goes through the links Ebix supports, such as Sunrise Exchange, premium funders and document management.
+- JAVLN. JAVLN offers documented APIs to synchronise policy, customer and claims data between systems.
+## What it means for an owner-led brokerage
+- Ask your vendor about API access before you plan. Ask what data you can read, what you can write, what it costs, and what security checks they need.
+- Keep the connection to the broking system small and separate. If the vendor’s API changes, only that one part changes.
+- Do not move trust money out of the broking system. Send summaries to Xero and read copies to your CRM. See how to connect your broking system to Xero and your CRM.
+- Compare build, buy and connect. Most brokerages do not need a new system. See what a broker system costs in Australia.
+## Method and limits
+- Desk research of public sources on 4 December 2026. This is not a survey of brokerages.
+- Vendor figures are what each vendor publishes about itself. We did not check them.
+- The table lists the systems that we found most often in public sources. It is not a full list of every system in the market.
+- Market figures come from the NIBA report “Data to Direction” (June 2026), produced with Allianz Australia and researched by CoreData, which uses broker survey responses and APRA industry data. Some figures come from press reports of that report.
+- We will check this page again each quarter. If a figure is wrong or out of date, email hello@beyondzenith.com.au with the source, and we will correct it and note the change here.
+## How to cite this page
+You may quote the figures on this page with a link to it, and to the original source of each figure.
+Beyond Zenith Software, “Australian broking systems in 2026: the market and the platforms”, 4 December 2026, https://beyondzenith.com.au/insights/australian-broking-systems-2026/
+Planning an integration with your broking system? Talk to us. See also software and data for insurance brokers.
+Sources: NIBA, “Data to Direction: Insights from the General Insurance Broking Profession”, June 2026; Insurance Business, “Nearly half of Australia’s general insurance running through brokers”, 3 June 2026; Insurance Business, “Steadfast lifts profit as broker network heads for new ownership”, 26 August 2026; Insurance Business, “Steadfast Technologies introduces new app to enhance broker efficiency”, 8 August 2024; Steadfast Technologies, “Steadfast Apps FAQs”; Ebix Australia, WinBEAT; Ebix Australia, WinBEAT NEXT; Duck Creek, “Partner: Ebix Australia”; JAVLN, Platform; JAVLN Developer Portal; BAIS Group. All pages accessed 4 December 2026.
+Anastas Manojlovski
+Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
+Anastas on LinkedIn
+## Planning a broking system integration?
 A few lines are enough. We’ll come back with questions, or a time to talk.
 Start a conversationhello@beyondzenith.com.au
 
