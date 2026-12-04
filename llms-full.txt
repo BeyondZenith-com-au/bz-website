@@ -7,8 +7,8 @@
 URL: https://beyondzenith.com.au/
 Title: Software, data and AI for regulated industries · Beyond Zenith
 
-# Software you own, from a team that stays.
-We build and run software, data and AI for Australian businesses in regulated industries: financial services, insurance, health, government, and freight and logistics. The code and data are yours, and we’re still here after go-live. Based in Melbourne.
+# Grow the business, not the headcount.
+Software, data and AI that remove the manual work from regulated businesses: financial services, insurance, health, government, local councils, freight and logistics.
 Start a conversation
 Beyond ZenithBeyond Zenıth
 ## Four ways we work with you
@@ -280,6 +280,256 @@ Start a conversationhello@beyondzenith.com.au
 
 ---
 
+URL: https://beyondzenith.com.au/industries/government/
+Title: Software development for government agencies · Beyond Zenith
+
+Home / Government agencies
+# Software for government agencies
+Agencies must keep old systems running, meet new rules for AI and security, and keep data in Australia. We modernise one system at a time, and we write down what an auditor will ask to see.
+Start a conversationEmail hello@beyondzenith.com.au
+## What we see
+### Old systems that cannot stop
+Core systems are often decades old, and people depend on the services they run. A big-bang replacement is a risk that most agencies cannot take.
+### New rules for AI
+The DTA policy for the responsible use of AI in government took effect on 15 December 2025. Agencies keep a register of AI use cases, name an owner for each one, and assess the impact during design. The remaining requirements start in December 2026.
+### Security you must prove
+Systems are measured against the Essential Eight, and some need an IRAP assessment against the Information Security Manual. Suppliers must show their controls, not only describe them.
+### Data that must stay in Australia
+Agencies need to know where data is stored, who can reach it, and what a supplier’s AI tools do with it.
+## What we build
+### Modernisation one piece at a time
+We put a new service in front of the old system, move one function across, test it, and then move the next. The old system keeps running until the new one is proven.
+### AI use cases with the records the policy asks for
+We build the AI feature and the records around it: the use case, the risks, the tests on your own data, and a log of what the system did.
+### Security controls you can show
+Access control, multi-factor sign-in, patching and audit logs, set up and written down so you can map them to the Essential Eight.
+### Data platforms in Australia
+Your data joined in one place on Amazon Web Services in the Sydney Region, or in your own cloud account.
+### Integrations between systems
+Connections between case management, CRM, records and finance systems, so staff stop copying data by hand.
+## How a project runs
+### Discovery session
+We learn your systems, your data and the problem. You get a short plan and a fixed estimate.
+### Clickable prototype
+Within two weeks, you see the main screens and test them with your team.
+### First version
+In four to six weeks, we build the first version around your current systems.
+### Run and improve
+A team sized to your budget supports the system and adds features each month.
+## Questions agencies ask
+### What does the DTA AI policy ask of an AI supplier?
+The agency owns the policy duties. The supplier gives the agency what it needs to meet them: a clear description of the use case, how it was tested, what data it uses, and logs that show what it did. We build these into the work from the start.
+### Is Beyond Zenith an IRAP assessor?
+No. IRAP assessments are done by assessors that the Australian Signals Directorate endorses. We build and document the controls that an assessor checks, and we work with your assessor.
+### Do we need to replace the whole system?
+Usually not at once. Moving one function at a time keeps the service running, and you can stop or change direction after each step.
+### Where does our data stay?
+In Australia. We build on Amazon Web Services in the Sydney Region. When your data must stay in your own cloud account, we build in that account.
+### Who does the work?
+Beyond Zenith is Australian-led, with developers working Australian business hours. One senior lead is your contact from the first workshop to the last release.
+## Our work
+Our founder led solution architecture at Whispir for nine years, working with emergency services, health departments and councils on systems that had to work on the worst day of the year.
+In our own work, we took over a live freight technology platform from another team. We put in a stricter release process, and we are retiring its old version one step at a time.
+## Services that fit
+- Technical advisoryArchitecture, a costed plan and a second opinion before you build.
+- Data and integration platformsYour systems connected, your data in one place you own.
+- AI consultingFrom the first use case to a system in production.
+## Further reading
+- Lean AI governance for financial servicesSeven areas of AI governance, from accountability to supplier checks. Most of it applies to any regulated organisation.
+- Claude for business: checks before go-liveEight checks before an AI prototype goes live: data location, accuracy, security, compliance, cost and support.
+## Tell us about your systems.
+A few lines are enough. We’ll come back with questions, or a time to talk.
+Start a conversationhello@beyondzenith.com.au
+
+---
+
+URL: https://beyondzenith.com.au/industries/health/
+Title: Healthcare software development · Beyond Zenith
+
+Home / Health
+# Healthcare software development
+Health services run on many clinical and admin systems that do not share data well. We connect them, build on them, and help you use AI without putting patient data at risk.
+Start a conversationEmail hello@beyondzenith.com.au
+## What we see
+### Systems that do not talk
+Practice management, booking, billing and reporting systems each hold part of the picture, and staff copy data between them by hand.
+### Sharing by default
+Since 1 July 2026, most pathology and diagnostic imaging reports must be uploaded to My Health Record. Providers need software that uploads reports and records the exceptions.
+### AI that may be a medical device
+The TGA reviewed twelve digital scribes and found that eight have functions likely to meet the definition of a medical device. An AI feature can change how your software is regulated.
+### Sensitive information
+Health information is sensitive information under the Privacy Act. Patients, boards and partners ask where it is stored and who can see it.
+## What we build
+### Integrations with clinical systems
+Connections between your practice management, booking, billing and reporting systems, using standards such as HL7 FHIR where a system supports them.
+### Patient and clinician portals
+Portals that read from the systems you already run, so you do not replace them.
+### Data platforms for reporting
+Your data joined in one place in Australia, so reports from different systems agree.
+### AI on your own data
+Summaries, search and document reading in your own cloud account. We measure accuracy on your own records, and a person checks the results that matter.
+### Answers for security reviews
+Access control, audit logs and data location, written down so you can answer boards, auditors and partners.
+## How a project runs
+### Discovery session
+We learn your systems, your data and the problem. You get a short plan and a fixed estimate.
+### Clickable prototype
+Within two weeks, you see the main screens and test them with your team.
+### First version
+In four to six weeks, we build the first version around your current systems.
+### Run and improve
+A team sized to your budget supports the system and adds features each month.
+## Questions health services ask
+### Will an AI feature make our software a medical device?
+It can. The TGA looks at what the software is intended to do. If it suggests a diagnosis or a treatment, it may be a medical device. We check this with you before we build, and your regulatory adviser makes the final call.
+### Can you connect to our practice management system?
+Usually, if the system has an API or a data export. We check what it offers in the discovery session, before you commit to the build.
+### What changed with My Health Record in 2026?
+Share by Default started on 1 July 2026. Most pathology and diagnostic imaging reports must now be uploaded to My Health Record, and Medicare benefits for those services depend on the upload.
+### Where does patient data stay?
+In Australia. We build on Amazon Web Services in the Sydney Region. When your data must stay in your own cloud account, we build in that account.
+### Who does the work?
+Beyond Zenith is Australian-led, with developers working Australian business hours. One senior lead is your contact from the first workshop to the last release.
+## Our work
+Our founder led solution architecture at Whispir for nine years, working with emergency services, health departments and councils on systems that had to work on the worst day of the year.
+In our own work, we read quotes and policy schedules with AI for an Australian insurance broker, and we check the results against data the client already trusts.
+## Services that fit
+- Data and integration platformsYour systems connected, your data in one place you own.
+- AI consultingFrom the first use case to a system in production.
+- Claude readiness reviewAccuracy, security, cost and compliance, checked before go-live.
+## Further reading
+- Claude for business: checks before go-liveEight checks before an AI prototype goes live: data location, accuracy, security, compliance, cost and support.
+## Tell us about your systems.
+A few lines are enough. We’ll come back with questions, or a time to talk.
+Start a conversationhello@beyondzenith.com.au
+
+---
+
+URL: https://beyondzenith.com.au/industries/local-government/
+Title: Software for local government and councils · Beyond Zenith
+
+Home / Local government
+# Software for local government
+Councils are replacing old core systems and starting to use AI, often at the same time. We build what sits around the core system, and we help you put AI governance in place before the tools spread.
+Start a conversationEmail hello@beyondzenith.com.au
+## What we see
+### New core systems, old gaps
+Many councils are moving to software-as-a-service suites from vendors such as TechnologyOne, Civica, Readytech and Datacom. The suite covers the core. Reports, integrations and local processes still need work.
+### AI ahead of governance
+A Maddocks survey of 337 officers across 75 Victorian councils found that almost two thirds use AI without clear governance behind it.
+### Planning under pressure
+Statutory planning teams carry more applications and housing targets. The MAV has published procurement guidelines for AI in statutory planning.
+### Data in many places
+Rates, property, customer requests and assets often sit in separate systems, so one question needs three reports.
+## What we build
+### Integrations around your core system
+Connections between the core suite and the systems it does not replace: GIS, bookings, payments, records and customer requests.
+### Data migration with checks
+We move data from the old system, check it against the source, and keep a record of every exception.
+### One place for council data
+Property, rates, requests and assets joined in Australia, so reports agree.
+### AI with governance first
+An AI policy, a register of AI use, and first use cases such as summaries of planning documents. A person makes every decision.
+### Answers for audit and privacy reviews
+Access control, audit logs and data location, written down for your audit and risk committee.
+## How a project runs
+### Discovery session
+We learn your systems, your data and the problem. You get a short plan and a fixed estimate.
+### Clickable prototype
+Within two weeks, you see the main screens and test them with your team.
+### First version
+In four to six weeks, we build the first version around your current systems.
+### Run and improve
+A team sized to your budget supports the system and adds features each month.
+## Questions councils ask
+### Do you replace our core system?
+No. We work around the core system that you chose, and we fill the gaps it leaves.
+### Can we use AI on planning applications?
+Yes, with care. AI can summarise documents and check them for missing items. A planner still makes every decision. The MAV guidelines are a good starting point for procurement.
+### What should a council AI policy cover?
+Which tools staff may use, what data may go into them, who approves new uses, and how you record and review them. OVIC published guidance on generative AI tools for the Victorian public sector in June 2026.
+### Where does our data stay?
+In Australia. We build on Amazon Web Services in the Sydney Region. When your data must stay in your own cloud account, we build in that account.
+### Who does the work?
+Beyond Zenith is Australian-led, with developers working Australian business hours. One senior lead is your contact from the first workshop to the last release.
+## Our work
+Our founder led solution architecture at Whispir for nine years, working with emergency services, health departments and councils on systems that had to work on the worst day of the year.
+In our own work, we are connecting a warehouse system to a freight platform with order files in both directions, and we are joining client records across Salesforce and other systems for an insurance broker.
+## Services that fit
+- Data and integration platformsYour systems connected, your data in one place you own.
+- AI consultingFrom the first use case to a system in production.
+- Technical advisoryArchitecture, a costed plan and a second opinion before you build.
+## Further reading
+- Lean AI governance for financial servicesSeven areas of AI governance, from accountability to supplier checks. Most of it applies to any regulated organisation.
+## Tell us about your systems.
+A few lines are enough. We’ll come back with questions, or a time to talk.
+Start a conversationhello@beyondzenith.com.au
+
+---
+
+URL: https://beyondzenith.com.au/industries/financial-services/
+Title: Fintech and financial services software · Beyond Zenith
+
+Home / Financial services
+# Software for financial services and fintech
+Lenders, insurers, advisers and fintechs need software that a regulator, an auditor and a bank partner can trust. We build data platforms and AI on documents, and we write down the controls your reviewers ask for.
+Start a conversationEmail hello@beyondzenith.com.au
+## What we see
+### Supplier reviews before you sign
+From 1 July 2026, APRA’s CPS 230 applies in full to banks, insurers and super funds, including their older service contracts. Their suppliers get longer questionnaires and stricter contract terms.
+### Documents read by hand
+Applications, statements, policy schedules and quotes arrive as PDFs and emails, and people key the data in by hand.
+### New duties on scams
+The Scams Prevention Framework puts new duties on banks. Most obligations start on 31 March 2027.
+### Data in many systems
+Customer, product and transaction data sit in different systems, so reports and AI tools disagree.
+## What we build
+### Document AI
+We read applications, quotes, statements and schedules with AI, put the data into your systems, and measure accuracy against data you trust.
+### Data platforms
+Your data joined in one place on Amazon Web Services in the Sydney Region, or in your own cloud account.
+### Integrations
+Connections between your CRM, such as Salesforce, your core systems and your reporting.
+### Controls you can show
+Access control, audit logs, data location and supplier documents, written down for CPS 230 and security reviews.
+### AI with governance
+An inventory of AI use, risk checks, and tests on your own data before go-live.
+## How a project runs
+### Discovery session
+We learn your systems, your data and the problem. You get a short plan and a fixed estimate.
+### Clickable prototype
+Within two weeks, you see the main screens and test them with your team.
+### First version
+In four to six weeks, we build the first version around your current systems.
+### Run and improve
+A team sized to your budget supports the system and adds features each month.
+## Questions fintechs and lenders ask
+### What does CPS 230 mean for our software supplier?
+If the supplier supports a critical operation, the regulated entity must manage it as a material service provider. That means a formal agreement, ongoing monitoring and a plan for disruption. Expect questions on security, data location, subcontractors and exit.
+### Is Beyond Zenith APRA-regulated?
+No. We are a supplier. We give you the documents and the controls that your CPS 230 and security reviews ask for.
+### Can AI read our documents accurately enough?
+It depends on the documents. We test on a sample of your own documents before you commit, and a person checks the results where accuracy matters.
+### Where does customer data stay?
+In Australia. We build on Amazon Web Services in the Sydney Region. When your data must stay in your own cloud account, we build in that account.
+### Who does the work?
+Beyond Zenith is Australian-led, with developers working Australian business hours. One senior lead is your contact from the first workshop to the last release.
+## Our work
+For an Australian insurance broker, we are building one source of truth for client identity across Salesforce and the broker’s other systems, and we read quotes and policy schedules with AI.
+For the same broker, we scoped what SOC 2 certification for one of its products would take.
+## Services that fit
+- Data and integration platformsYour systems connected, your data in one place you own.
+- AI consultingFrom the first use case to a system in production.
+- Claude readiness reviewAccuracy, security, cost and compliance, checked before go-live.
+## Further reading
+- Lean AI governance for financial servicesSeven areas of AI governance, from accountability to supplier checks. Most of it applies to any regulated organisation.
+- Claude for business: checks before go-liveEight checks before an AI prototype goes live: data location, accuracy, security, compliance, cost and support.
+## Tell us about your systems.
+A few lines are enough. We’ll come back with questions, or a time to talk.
+Start a conversationhello@beyondzenith.com.au
+
+---
+
 URL: https://beyondzenith.com.au/industries/insurance/
 Title: Software and data for insurance brokers · Beyond Zenith
 
@@ -333,6 +583,10 @@ It matches client records across Salesforce and the broker’s other systems, so
 ## Services that fit
 - Data and integration platformsYour systems connected, your data in one place you own.
 - Claude readiness reviewAccuracy, security, cost and compliance, checked before go-live.
+## Further reading
+- What a broker system costs in AustraliaBuild, buy or connect, what moves the price, and how to get a fixed estimate.
+- Connect your broking system to Xero and your CRMWhat stays where, and three ways to connect them.
+- AI for claims and renewals in a brokerageWhere AI helps first, and five rules to keep client data safe.
 ## Tell us about your systems.
 A few lines are enough. We’ll come back with questions, or a time to talk.
 Start a conversationhello@beyondzenith.com.au
@@ -355,6 +609,10 @@ Many platforms grew faster than their cloud security. Old settings and wide acce
 Each new customer needs rates, lanes and accounts set up, and people often do this by hand.
 ### Pricing and quoting
 Quotes depend on many rates and rules. AI can help, but only on a platform that is stable first.
+### Links to warehouses and carriers
+Orders, labels and tracking move between warehouse systems, carriers and the platform. Each link fails in its own way, often at night.
+### New safety duties
+The amended Heavy Vehicle National Law started on 1 August 2026. Parties in the chain of responsibility need records that show how they manage safety.
 ## What we build
 ### A safe release process
 Each change gets a risk rating, a peer review and a test in a sandbox before it goes live.
@@ -365,7 +623,9 @@ Rates, lanes and accounts loaded from your customers’ files, and checked by a 
 ### Quoting and rate data
 Your rate tables and rules in one place, ready for automation and AI.
 ### Integrations
-Connections to carriers, customers and accounting systems.
+Connections to warehouse systems, carriers, customers and accounting systems: APIs where they exist, and files such as EDI where they do not.
+### Transport management features
+Booking, tracking, labels and proof of delivery added to the platform you have, so you do not have to buy a new transport management system.
 ## How a project runs
 ### Review
 We review the code, the cloud set-up and the release process, and rank the risks.
@@ -380,6 +640,10 @@ Yes. We start with a review of the code, the cloud set-up and the release proces
 Beyond Zenith is Australian-led, with developers working Australian business hours. One senior lead is your contact for priorities and releases.
 ### Do you work on AWS?
 Yes. We build and run platforms on Amazon Web Services, in the Sydney Region when your data must stay in Australia.
+### Should we buy a transport management system or build our own?
+Buy one when your process is standard. Build or extend when the platform is your product, or when your process is what sets you apart. Many businesses do both: they buy the core and connect it to the rest.
+### Can you connect our platform to a warehouse system?
+Yes, when the warehouse system has an API or can exchange files. We are doing this now for a freight platform, with order files in both directions.
 ## Our work
 For an Australian freight technology platform, our delivery team maintains and develops the product each month.
 We put in a stricter release process: a risk rating for each change, peer review, AI code review, a test merge in a sandbox, and a final check by the tech lead. We also reviewed the platform’s AWS security, and we are fixing the findings in order of risk before the next work on onboarding and AI.

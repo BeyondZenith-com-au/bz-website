@@ -243,3 +243,29 @@ main:focus { outline: none; }
 .s-body .list li { margin: 0 0 8px; }
 .s-body .list li::marker { color: var(--dim); }
 .s-head .byline { margin: 0 0 28px; }
+
+/* ---------- Sector hero on paper (test, 3 Dec 2026) ----------
+   A light head with big type and an abstract block field (hero-art.js), one amber block.
+   The practical motion band moves to the middle of the page (.s-work). */
+.s-head--paper { background: var(--paper); color: var(--night); padding-bottom: clamp(32px, 4vw, 56px); }
+.s-head--paper .crumbs, .s-head--paper .crumbs a { color: var(--paper-soft); }
+.s-head--paper .crumbs a:hover { color: var(--night); }
+.s-head--paper h1 { font-weight: 600; font-size: clamp(48px, 7.4vw, 120px); letter-spacing: -0.06em; line-height: 0.92; max-width: 13ch; grid-column: 1 / -1; }
+.s-head--paper .lede { color: var(--paper-soft); }
+.s-head--paper .link { color: var(--night); }
+.s-head--paper :focus-visible { outline-color: var(--night); }
+.s-head--paper .button:hover { background: var(--night); color: var(--ink); }
+.s-head--paper { position: relative; min-height: 100svh; display: flex; flex-direction: column; }
+/* Phone and tablet: text first, then the art fills the rest of the first screen. */
+.s-art { position: relative; flex: 1 1 auto; min-height: 140px; margin: clamp(16px, 3vw, 40px) var(--margin) 0; }
+@media (min-width: 1001px) {
+  /* Desktop: text on the left half, art on the right half; they never share space. */
+  .s-head--paper { justify-content: center; }
+  .s-head--paper .grid > * { grid-column: 1 / 7; }
+  .s-head--paper h1 { font-size: clamp(48px, 5.4vw, 96px); }
+  .s-art { position: absolute; left: 54%; right: var(--margin); top: calc(96px + 2vh); bottom: clamp(32px, 4vw, 56px); margin: 0; min-height: 0; }
+}
+.s-art canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.s-work { padding-top: var(--section); }
+.s-work .s-band { margin-top: 0; }
+@media (max-width: 1000px) { .s-head--paper { padding-top: calc(72px + 3vh); } .s-head--paper .crumbs { margin-bottom: 16px; } .s-head--paper .lede { margin-bottom: 24px; } }

@@ -10,11 +10,28 @@
     let answered = false;
     const io = new IntersectionObserver((entries) => {
       answered = true;
-      for (const e of entries) if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      // With motion allowed, an entrance plays again each time it comes back into view (up or down).
+      // With reduced motion it plays once and stays.
+      for (const e of entries) {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); if (reduce) io.unobserve(e.target); }
+        else if (!reduce) e.target.classList.remove('is-in');
+      }
     }, { rootMargin: '0px 0px -10% 0px', threshold: 0.08 });
     document.querySelectorAll('[data-reveal], [data-reveal-band], .portrait, .mail, .rise').forEach((el) => io.observe(el));
     // The observer always answers once soon after it starts. If it does not, show everything.
     setTimeout(() => { if (!answered) document.documentElement.classList.remove('js'); }, 2000);
+  }
+
+  // Hero: the name (letter by letter) and the copy play their load animation again each time
+  // they come back into view. Reduced motion: no replay.
+  if (!reduce && 'IntersectionObserver' in window) {
+    const replay = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) e.target.classList.remove('is-gone');
+        else e.target.classList.add('is-gone', 'is-again');
+      }
+    }, { threshold: 0 });
+    document.querySelectorAll('.hero__name, .hero__copy').forEach((el) => replay.observe(el));
   }
 
   // The bar: transparent over the hero, solid after it, out of the way while reading down.

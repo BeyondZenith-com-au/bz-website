@@ -23,8 +23,12 @@ Key facts:
 
 ## Industries
 
-- [Insurance](https://beyondzenith.com.au/industries/insurance/)
-- [Freight and logistics](https://beyondzenith.com.au/industries/freight-and-logistics/)
+- [Government agencies](https://beyondzenith.com.au/industries/government/): legacy systems modernised one step at a time, AI built to the DTA policy for AI in government, security controls mapped to the Essential Eight, data in Australia.
+- [Health](https://beyondzenith.com.au/industries/health/): integrations between clinical and admin systems, data platforms and AI, with patient data kept in Australia.
+- [Local government](https://beyondzenith.com.au/industries/local-government/): integrations and data migration around council core systems, council data in one place, and AI with governance first.
+- [Insurance](https://beyondzenith.com.au/industries/insurance/): client data joined across broking, CRM and policy systems, built in your environment.
+- [Financial services](https://beyondzenith.com.au/industries/financial-services/): document AI, data platforms, and the controls that CPS 230 reviews ask suppliers for.
+- [Freight and logistics](https://beyondzenith.com.au/industries/freight-and-logistics/): warehouse and carrier integrations, transport management features, and a team that maintains your platform.
 
 ## Insights
 
