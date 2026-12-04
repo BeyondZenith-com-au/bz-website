@@ -28,7 +28,12 @@
       "name": "Beyond Zenith Software Pty Ltd",
       "alternateName": "Beyond Zenith",
       "url": "https://beyondzenith.com.au/",
-      "logo": "https://beyondzenith.com.au/brand/mark-signature.png",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://beyondzenith.com.au/brand/logo-300.png",
+        "width": 300,
+        "height": 300
+      },
       "email": "hello@beyondzenith.com.au",
       "telephone": "+61 400 922 464",
       "taxID": "54 654 970 091",
@@ -40,14 +45,10 @@
         "addressCountry": "AU"
       },
       "founder": {
-        "@type": "Person",
-        "name": "Anastas Manojlovski",
-        "jobTitle": "Founder and principal",
-        "sameAs": "https://www.linkedin.com/in/anastasm"
+        "@id": "https://beyondzenith.com.au/#anastas"
       },
       "sameAs": [
-        "https://www.linkedin.com/company/beyond-zenith",
-        "https://www.linkedin.com/in/anastasm"
+        "https://www.linkedin.com/company/beyond-zenith"
       ],
       "@id": "https://beyondzenith.com.au/#organization",
       "image": "https://beyondzenith.com.au/brand/og-image.jpg",
@@ -109,6 +110,20 @@
             }
           }
         ]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://beyondzenith.com.au/#anastas",
+      "name": "Anastas Manojlovski",
+      "jobTitle": "Founder and principal",
+      "url": "https://www.linkedin.com/in/anastasm",
+      "sameAs": [
+        "https://www.linkedin.com/in/anastasm"
+      ],
+      "image": "https://beyondzenith.com.au/anastas.jpg",
+      "worksFor": {
+        "@id": "https://beyondzenith.com.au/#organization"
       }
     },
     {
