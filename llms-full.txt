@@ -69,7 +69,7 @@ Since 2021 I’ve built and led offshore engineering teams delivering cloud, dat
 A few lines are enough. We’ll come back with questions, or a time to talk.
 Or email us directly
 hello@beyondzenith.com.au
-Or book a 30-minute call
+Book a 30-minute call
 LinkedIn Back to top
 
 ---
@@ -150,7 +150,7 @@ Before Beyond Zenith, Anastas led solution architecture across Australia and New
 - Technical advisoryArchitecture, a costed plan and a second opinion before you build.
 ## Tell us what you’re working on.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -194,7 +194,7 @@ Our founder, Anastas Manojlovski, has run partner programmes with AWS, Anthropic
 - Technical advisoryArchitecture, a costed plan and a second opinion before you build.
 ## Tell us what you’re working on.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -234,7 +234,7 @@ That work was with emergency services, health departments and councils, on syste
 - Data and integration platformsYour systems connected, your data in one place you own.
 ## Tell us what you’re working on.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -278,7 +278,7 @@ Since 2021, our teams have delivered cloud, data and AI platforms for Australian
 - Delivery teamsA dedicated team that builds and maintains your product.
 ## Tell us about your prototype.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -341,7 +341,7 @@ In our own work, we took over a live freight technology platform from another te
 - Claude for business: checks before go-liveEight checks before an AI prototype goes live: data location, accuracy, security, compliance, cost and support.
 ## Tell us about your systems.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -403,7 +403,7 @@ In our own work, we read quotes and policy schedules with AI for an Australian i
 - Claude for business: checks before go-liveEight checks before an AI prototype goes live: data location, accuracy, security, compliance, cost and support.
 ## Tell us about your systems.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -465,7 +465,7 @@ In our own work, we are connecting a warehouse system to a freight platform with
 - Lean AI governance for financial servicesSeven areas of AI governance, from accountability to supplier checks. Most of it applies to any regulated organisation.
 ## Tell us about your systems.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -528,7 +528,7 @@ For the same broker, we scoped what SOC 2 certification for one of its products 
 - Claude for business: checks before go-liveEight checks before an AI prototype goes live: data location, accuracy, security, compliance, cost and support.
 ## Tell us about your systems.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -591,7 +591,7 @@ It matches client records across Salesforce and the broker’s other systems, so
 - AI for claims and renewals in a brokerageWhere AI helps first, and five rules to keep client data safe.
 ## Tell us about your systems.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -654,7 +654,7 @@ We put in a stricter release process: a risk rating for each change, peer review
 - Technical advisoryArchitecture, a costed plan and a second opinion before you build.
 ## Tell us about your platform.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -691,7 +691,7 @@ Our founder, Anastas Manojlovski, has run partner programmes with AWS, Anthropic
 Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
 ## Tell us what you want AI to do.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -747,7 +747,7 @@ We do not hold these certifications ourselves. We build to the standards that ou
 Yes. We sign NDAs, and we can arrange police checks for the people on your project. When a project needs a government security clearance, we work with you on the clearance process.
 ## Still have a question?
 Send us a few lines. We’ll reply with an answer, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -782,7 +782,7 @@ If your data’s a mess, AI gives you confident answers from bad records.
 A medallion setup is a simple way to think about it. Bronze is the raw data as it lands. Silver is cleaned up and matched. Gold is what the business actually uses. Databricks explains it well.
 ## Let’s talk
 Want to talk about shipping AI in your business? Get in touch.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 Follow me and Beyond Zenith on LinkedIn.
 
 ---
@@ -817,7 +817,7 @@ Talk · 11 November 2026
 From the Shipping with AI meetup at Nintex, Melbourne. Four questions to take back to your team, the “deeper, not bigger” prompt, writing the spec first, and sorting the data out before the AI.
 ## Want us to speak at your event?
 Tell us about your meetup or team, and the topic you have in mind.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -894,7 +894,7 @@ Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution
 Anastas on LinkedIn
 ## Tell us what you’re working on.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -964,7 +964,7 @@ Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution
 Anastas on LinkedIn
 ## Tell us what you’re working on.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -1029,7 +1029,7 @@ Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution
 Anastas on LinkedIn
 ## Tell us about your inbox.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -1098,7 +1098,7 @@ Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution
 Anastas on LinkedIn
 ## Tell us about your systems.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -1163,7 +1163,7 @@ Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution
 Anastas on LinkedIn
 ## Tell us about your systems.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
@@ -1212,7 +1212,7 @@ Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution
 Anastas on LinkedIn
 ## Tell us what you’re working on.
 A few lines are enough. We’ll come back with questions, or a time to talk.
-Start a conversationBook a 30-minute callhello@beyondzenith.com.au
+Book a 30-minute callStart a conversationhello@beyondzenith.com.au
 
 ---
 
