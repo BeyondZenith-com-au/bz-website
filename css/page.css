@@ -195,6 +195,8 @@ main:focus { outline: none; }
 .prose a { color: var(--ink); text-decoration-color: var(--dim); text-underline-offset: 0.25em; transition: color var(--t-hover) ease, text-decoration-color var(--t-hover) ease; }
 .prose a:hover { color: var(--star); text-decoration-color: var(--star); }
 .prose code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; color: var(--ink); background: var(--deep); padding: 1px 6px; }
+.prose .cite { overflow-wrap: anywhere; }
+.prose .table-scroll { overflow-x: auto; max-width: 80ch; }
 .prose table { width: 100%; margin: 8px 0 24px; border-collapse: collapse; font-size: var(--step-small); }
 .prose th, .prose td { padding: 12px 16px 12px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
 .prose th { color: var(--ink); font-weight: 500; }
