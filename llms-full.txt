@@ -50,7 +50,7 @@ Working software every month, shown in a demo before you’re invoiced.
 ### Then we stay.
 Support, monitoring and improvements, with the code and data always yours.
 ## Anastas Manojlovski
-Founder and principal
+Managing Director
 I’ve spent my career between engineering and the people who buy it. For nine years at Whispir I led solution architecture across Australia and New Zealand, working with emergency services, health departments and councils on systems that had to work on the worst day of the year.
 Since 2021 I’ve built and led offshore engineering teams delivering cloud, data and AI platforms for Australian businesses, and run partner programmes with AWS, Anthropic and OpenAI. Beyond Zenith is where I bring that together: a small, senior-led team that delivers, and stays accountable after go-live.
 ### Record
@@ -886,7 +886,7 @@ We help mid-sized financial services businesses set up lean AI governance and va
 Talk to us about a framework for your business. See also Claude for business: what to check before your prototype goes live.
 Sources: APRA, CPS 230 and CPS 234 (apra.gov.au/standards); consult.industry.gov.au/ai-mandatory-guardrails.
 Anastas Manojlovski
-Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
+Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
 Anastas on LinkedIn
 ## Tell us what you’re working on.
 A few lines are enough. We’ll come back with questions, or a time to talk.
@@ -956,7 +956,7 @@ Our Claude readiness review checks your prototype for accuracy, security, cost a
 Not sure which platform, or where to start? Talk to us. We'll give you a straight answer, even if the answer is "not yet".
 Sources: Anthropic pricing (claude.com/pricing); AWS Bedrock User Guide: cross-Region inference, geographic cross-Region inference, data protection and data retention; Anthropic newsroom.
 Anastas Manojlovski
-Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
+Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
 Anastas on LinkedIn
 ## Tell us what you’re working on.
 A few lines are enough. We’ll come back with questions, or a time to talk.
@@ -1021,7 +1021,7 @@ We do not promise a number before we test it. We measure accuracy on your own re
 Want to test one flow on your own inbox? Talk to us. See also the Claude readiness review and software and data for insurance brokers.
 Sources: OAIC, “Guidance on privacy and the use of commercially available AI products”; OAIC, “New resources on transparency for use of AI and automated decision-making”; NIBA, Insurance Brokers Code of Practice; ASIC, INFO 253 (claims handling and settling); AWS, cross-Region inference in Australia; AWS, “Data protection – Amazon Bedrock”; AWS Security Blog, zero data retention on Amazon Bedrock.
 Anastas Manojlovski
-Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
+Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
 Anastas on LinkedIn
 ## Tell us about your inbox.
 A few lines are enough. We’ll come back with questions, or a time to talk.
@@ -1090,7 +1090,7 @@ For simple, low-risk flows, yes. For money and client data, use a connection tha
 Want to see what your systems can share? Talk to us. See also what a broker system costs and data and integration platforms.
 Sources: Steadfast Technologies, “Steadfast Apps FAQs”; Ebix Australia, WinBEAT; JAVLN Developer Portal; JAVLN, “Trust accounting and financial management for insurance brokers”; Xero Developer, “Limits”; Corporations Act 2001, Part 7.8 (general reference).
 Anastas Manojlovski
-Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
+Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
 Anastas on LinkedIn
 ## Tell us about your systems.
 A few lines are enough. We’ll come back with questions, or a time to talk.
@@ -1155,7 +1155,7 @@ A clickable prototype within two weeks. A first version in four to six weeks.
 Want a fixed estimate for your brokerage? Talk to us. See also software and data for insurance brokers and data and integration platforms.
 Sources: Hatchet, “How much does custom software cost in Australia? (2026 guide)”; AW Labs, “How much does custom software cost in Australia? (2026 guide)”; Ebix Australia, WinBEAT.
 Anastas Manojlovski
-Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
+Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
 Anastas on LinkedIn
 ## Tell us about your systems.
 A few lines are enough. We’ll come back with questions, or a time to talk.
@@ -1204,7 +1204,7 @@ Clients now ask how a supplier keeps their data safe while AI writes the code. O
 If your team ships fast with AI but not always the right thing, talk to us. See also technical advisory and delivery teams.
 Sources: GitHub Spec Kit README and GitHub blog (2 September 2025); OpenSpec README; kiro.dev; Birgitta Böckeler, "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl", martinfowler.com (15 October 2025).
 Anastas Manojlovski
-Founder and principal, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
+Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
 Anastas on LinkedIn
 ## Tell us what you’re working on.
 A few lines are enough. We’ll come back with questions, or a time to talk.
