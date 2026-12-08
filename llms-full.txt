@@ -68,7 +68,9 @@ Since 2021 I’ve built and led offshore engineering teams delivering cloud, dat
 ## Tell us what you’re working on.
 A few lines are enough. We’ll come back with questions, or a time to talk.
 Or email us directly
-hello@beyondzenith.com.au Book a 30-minute call LinkedIn Back to top
+hello@beyondzenith.com.au
+Or book a 30-minute call
+LinkedIn Back to top
 
 ---
 
@@ -716,6 +718,8 @@ A big consultancy gives you a large team, high rates and a long ramp-up. A freel
 We offer fixed-price projects, monthly retainers or a mix of the two. First, we help you define the outcome and the scope. Then we agree the model that suits your budget and how you like to work.
 ### What is the smallest engagement?
 Our smallest engagements start from $5,000 AUD (excluding GST).
+### How do we start?
+Book a 30-minute call, or send us a few lines through the contact form. In the first call, we talk about what you need and the outcome you want. Then we suggest a scope and a way to work together.
 ### How fast can you start?
 For most projects, we can start within days of agreement. Larger teams can take longer to put together.
 ### What happens after go-live?
