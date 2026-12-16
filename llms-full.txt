@@ -794,6 +794,9 @@ Home / Insights
 # Articles and talks
 Notes from our talks, and articles on shipping software, data and AI that reach production.
 ## Latest
+Article · 16 December 2026
+### How to build a single source of truth (SSOT) for a small business
+Turn the files in your systems into one set of trusted data that people, AI and dashboards can query. Seven steps, data lake or data warehouse, five options and what each costs.
 Data · 4 December 2026
 ### Australian broking systems in 2026: the market and the platforms
 Broker share of general insurance, the main broking systems, where each runs and how it connects. Every figure links to its source.
@@ -1164,6 +1167,101 @@ Usually not. The CRM gets a read copy of each client from the broking system, so
 For simple, low-risk flows, yes. For money and client data, use a connection that checks each step, logs it, and alerts a person when something fails.
 Want to see what your systems can share? Talk to us. See also what a broker system costs and data and integration platforms. If you want a team to run the connections after go-live, see delivery teams.
 Sources: Steadfast Technologies, “Steadfast Apps FAQs”; Ebix Australia, WinBEAT; JAVLN Developer Portal; JAVLN, “Trust accounting and financial management for insurance brokers”; Xero Developer, “Limits”; Corporations Act 2001, Part 7.8 (general reference).
+Anastas Manojlovski
+Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
+Anastas on LinkedIn
+## Tell us about your systems.
+A few lines are enough. We’ll come back with questions, or a time to talk.
+Book a 30-minute callhello@beyondzenith.com.au
+
+---
+
+URL: https://beyondzenith.com.au/insights/single-source-of-truth-small-business/
+Title: Single source of truth (SSOT) for small business · Beyond Zenith
+
+Home / Insights / Single source of truth
+# How to build a single source of truth (SSOT) for a small business
+Turn the files in your systems into one set of trusted data that people, AI and dashboards can query. The same seven steps work in any industry.
+By Anastas Manojlovski · 16 December 2026
+Short answer. A single source of truth (SSOT) is one place where all your business data lives, clean and matched, so everyone works from the same numbers. We call an SSOT that people, AI, agents and dashboards can all query a company brain. In most firms that data is still in files: PDFs, scans, spreadsheets and emails spread over several systems. The brain turns those files into structured data and matches the records across systems, so a job that took many manual steps takes one. One of our clients needed 2 to 3 days to find and read the files for each proposal. Now the proposal starts from one query. For a firm with about 10 staff and 3 systems, the first job goes live in 6 to 12 weeks and costs from about $40k, after a 2-week map from $8k. The final price depends on scope.
+## Why do most businesses have no single source of truth?
+Owners ask us:
+- “We look in four systems to answer one client question. Why?”
+- “Our people spend days putting a proposal together.”
+- “We bought AI licences, but it can’t see our data.”
+- “Every report is a spreadsheet someone builds by hand.”
+- “Do we need to be a big company for this?”
+In each case the knowledge exists, but it sits in files that people must find and read. An AI knowledge base can search those files. It cannot add up the numbers in them or match one customer across two systems.
+## What does a company brain look like in practice?
+A financial services client wrote each proposal from data in four systems: a CRM, a file store and two industry platforms. A proposal took 2 to 3 days and four steps:
+- Find every relevant file for the client.
+- Get the facts out of each file, by hand or with AI.
+- Analyse them.
+- Write the proposal.
+We built a company brain in the client’s own cloud account, in an Australian region. Every file comes in as it is. Each document type (quotes, schedules, forms, policy documents) has its own extractor, which turns the file into checked fields. The brain then matches the records across the four systems on keys such as the business number and the policy number. The proposal now starts from one query, and the client can see patterns across all customers that no single system showed. This is the work our data platforms team does.
+## How do you build an SSOT? (7 steps)
+We use the same method in every industry:
+- Pick one job. A proposal, a quote, a reconciliation, a claim or a rate card.
+- Map the sources. Which systems, which file types, how many, and which keys join them.
+- Raw layer (bronze). Take in every file and record as it is, with a note of where it came from.
+- Clean layer (silver). Turn unstructured files into structured, checked data. Most of the work is here.
+- Trusted layer (gold). Match records across systems into customers, policies, shipments and events. Check the numbers against figures you already trust.
+- Use it. Ask questions in plain English, run agents, build dashboards or connect other software.
+- Grow it. Add one source or document type at a time, then meetings, email and chat. An internal knowledge base grows with the company.
+Only the sources, the document types and the keys change from one industry to the next. A broker joins records on policy numbers; a freight company joins them on consignment numbers. (If your broking system itself is the problem, read build, buy or connect first.)
+## Data lake vs data warehouse: which one do you need?
+A data warehouse holds structured data (tables) for reports. A data lake holds everything in its raw form, including unstructured data such as PDFs, scans and emails. A company brain uses both. The lake takes in every file as it is (the raw layer), and the clean and trusted layers produce tables of warehouse quality. If most of your knowledge is in documents, you need the lake. If it is already in tables, a warehouse can be enough.
+## Can you build a data lake on AWS for a small business?
+Yes, and it does not need a big budget. Files land in Amazon S3, extraction runs on demand, and a serverless database pauses when nobody uses it, which keeps running costs low. The same pattern works on Azure and Google Cloud, but AWS is where our team is strongest. We build it as code in your own AWS account, so you own it.
+## Is this the same as AI knowledge management?
+Partly. AI knowledge management tools help people find and summarise documents. A single source of truth also turns those documents into data you can count, match and check. A knowledge tool is enough for policies and how-to pages. You need a company brain when the answer needs numbers from many systems. Before staff rely on either, read what to check before Claude goes live.
+## What are the options, and what do they cost?
+### 1. Turn on the AI tool you already pay for
+Claude, ChatGPT, Copilot and Amazon Quick can connect to your files and email.
+- Good for: finding and summarising documents, and a fast start for staff.
+- Watch for: it reads files one at a time, so it cannot add up numbers across 500 PDFs or match records across systems. If your team builds its own tools on it, check them before staff or customers depend on them. Our Claude readiness review measures accuracy on your own data, finds security gaps and estimates running costs in two weeks.
+### 2. Buy a document-reading tool
+Intelligent document processing tools read invoices and forms and give you the fields. They are usually priced per page, so the software is cheap for low volumes; the cost is in connecting the output to your other systems.
+- Good for: one document type in high volume.
+- Watch for: you get the fields from each document, but no matched view across your systems.
+### 3. Buy an enterprise AI search product
+Tools such as Glean search across all your systems. Reports put the price at about US$50 to 75 a person a month, with a minimum near 100 seats.
+- Good for: large firms with many systems.
+- Watch for: you can find documents, but you still cannot count on the numbers in them.
+### 4. Build a company brain for one job, then grow it
+Map one job, turn its files into structured data, match it across systems, and open it to AI and dashboards.
+- Cost with us: from $8k for the 2-week map, from $40k for the first job live, and from $5k a month to grow and run it. Final prices depend on scope.
+- Good for: firms of about 10 staff or more, with 3 or more systems and a job that takes days.
+- Watch for: scope creep. Start with one job and add the next when the first one works.
+### 5. Run a full data platform programme
+All systems, all data and a data team.
+- Good for: large firms.
+- Watch for: it can take months before anyone sees a result.
+## What decides the price of a company brain?
+The industry does not change the price much. These five things do:
+- The number of sources.
+- The number of document types.
+- How messy the files are (clean PDFs or phone photos of forms).
+- How much access your systems give to their data.
+- Compliance needs, for example data that must stay in Australia. Our lean AI governance guide covers the rules to set first.
+Cloud running costs are separate, and you pay them to your cloud provider.
+## Questions owners ask
+### What is a single source of truth (SSOT)?
+One trusted place for your business data, so every person, report and AI tool uses the same numbers.
+### What is a company brain?
+A single source of truth built for AI. It holds your business’s files and records as structured data, matched across systems, so people, AI and dashboards can query it.
+### Do we need to be a big company?
+No. About 10 staff and 3 systems is enough when one job takes days each week. Smaller firms can do it, but the payback is slower.
+### Which cloud do you use?
+Yours. We build on any of the main clouds. We know AWS best, and an Australian region keeps your data onshore.
+### Who owns the company brain?
+You do. It runs in your cloud account and the data stays yours.
+### Will the AI make mistakes?
+It can. Before we build, we write test questions with known answers, and we run them each month. For an AI tool you already have, a Claude readiness review measures its accuracy on your own data.
+### How do we start?
+With a 2-week map. You get the job, the sources, a measure of how long the job takes today, the test questions and a fixed quote. Not sure where AI fits first? Start with AI consulting.
+Want a fixed quote for your first job? Talk to us. See also data and integration platforms and document AI and data for financial services.
+Sources: Vendr, Glean buyer guide; eesel, “A guide to Glean pricing in 2026”.
 Anastas Manojlovski
 Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
 Anastas on LinkedIn

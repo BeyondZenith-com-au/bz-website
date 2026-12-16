@@ -33,6 +33,7 @@ Key facts:
 ## Insights
 
 - [Articles and talks](https://beyondzenith.com.au/insights/)
+- [How to build a single source of truth (SSOT) for a small business](https://beyondzenith.com.au/insights/single-source-of-truth-small-business/): what a company brain is (a single source of truth that AI can use), 7 steps to build one, data lake vs data warehouse, a data lake on AWS, five options with costs (AUD ex-GST).
 - [Lean AI governance: a practical framework for Australian financial services](https://beyondzenith.com.au/insights/ai-governance-australia/): A lean, practical AI governance framework for mid-sized Australian financial services businesses: seven areas, from accountability and approved tools to testing, training and supplier checks. Built for APRA, ASIC and Privacy Act obligations.
 - [Claude for business: what to check before your prototype goes live](https://beyondzenith.com.au/insights/claude-for-business-before-go-live/): A Claude prototype is quick to build. Before staff or customers depend on it, check the platform, your data, accuracy, security, compliance, cost and support. A practical guide for Australian businesses.
 - [AI for claims and renewals in a brokerage](https://beyondzenith.com.au/insights/ai-claims-renewals-brokerage/): where AI helps a brokerage first, what it costs, and five rules to keep client data safe (OAIC guidance, data in Australia, APP 1.7 from 10 December 2026).
