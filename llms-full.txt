@@ -1240,7 +1240,7 @@ Title: Spec-driven development with AI · Beyond Zenith
 Home / Insights / Spec-driven development
 # Spec-driven development: write the spec before the AI writes the code
 AI writes code fast, so the expensive mistake now is fast code for the wrong thing.
-By Anastas Manojlovski · 20 November 2026 · Updated 26 November 2026
+By Anastas Manojlovski · 20 November 2026 · Updated 16 December 2026
 Spec-driven development is one way to fix that. I talked about it at the Shipping with AI meetup at Nintex. This is the longer version.
 ## What is spec-driven development?
 GitHub puts it simply: "Instead of coding first and writing docs later, in spec-driven development, you start with a (you guessed it) spec."
