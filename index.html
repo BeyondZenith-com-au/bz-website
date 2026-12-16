@@ -50,7 +50,8 @@
         "@id": "https://beyondzenith.com.au/#anastas"
       },
       "sameAs": [
-        "https://www.linkedin.com/company/beyond-zenith"
+        "https://www.linkedin.com/company/beyond-zenith",
+        "https://chatgpt.com/b/beyond-zenith"
       ],
       "@id": "https://beyondzenith.com.au/#organization",
       "image": "https://beyondzenith.com.au/brand/og-image.jpg",
@@ -84,7 +85,17 @@
             "itemOffered": {
               "@type": "Service",
               "name": "Claude readiness review",
-              "url": "https://beyondzenith.com.au/services/claude-readiness-review/"
+              "url": "https://beyondzenith.com.au/services/claude-readiness-review/",
+              "description": "A fixed-price, two-week review of a Claude prototype for accuracy, security, running cost and compliance, with a written report and a costed fix plan."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Brain map",
+              "url": "https://beyondzenith.com.au/services/data-platforms/",
+              "description": "A fixed-price, two-week plan for a single source of truth: one job chosen, its sources and keys mapped, a before-measure, test questions and a fixed quote for the build."
             }
           },
           {
@@ -249,6 +260,13 @@ main:focus { outline: none; }
 .svc li { padding: 4px 0; }
 .svc__more { display: inline-block; margin-top: 20px; padding: 8px 0; color: var(--ink); text-decoration: underline; text-decoration-color: var(--dim); text-underline-offset: 0.3em; transition: text-decoration-color var(--t-hover) ease, color var(--t-hover) ease, text-underline-offset var(--t-hover) var(--ease-out); }
 .svc__more:hover { color: var(--star); text-decoration-color: currentColor; text-underline-offset: 0.42em; }
+/* Fixed-price offers: two offers, half width each */
+.offers { padding-bottom: var(--section); }
+.offers .svc { grid-column: span 6; }
+.offers .svc__desc { max-width: 34ch; }
+.offers .svc__more + .svc__more { margin-left: 28px; }
+.contact__gpt { margin: 16px 0 0; font-size: var(--step-small); }
+.contact__gpt a { display: inline-block; padding: 12px 0; color: var(--night); text-underline-offset: 0.3em; }
 
 /* ---------- How it works: the stair, then four steps rising ---------- */
 .how { background: var(--night); padding-bottom: calc(var(--section) * 0.7); }
@@ -375,7 +393,8 @@ button.button { border: 0; border-radius: 0; font-family: inherit; cursor: point
   .hero__name .w { display: block; }
   .head p { grid-column: 1 / -1; }
   .band { aspect-ratio: 4 / 3; }
-  .svc, .svc:last-child { grid-column: 1 / -1; }
+  .svc, .svc:last-child, .offers .svc { grid-column: 1 / -1; }
+  .offers .svc__more + .svc__more { margin-left: 0; display: block; margin-top: 4px; }
   .how__hero { height: 60svh; min-height: 380px; }
   .rise { grid-template-columns: minmax(0, 1fr); row-gap: 40px; }
   .rise li { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 16px; }
@@ -525,6 +544,27 @@ button.button { border: 0; border-radius: 0; font-family: inherit; cursor: point
     <p data-reveal style="--n:1"><span>Latest article</span> Lean AI governance for Australian financial services. <a href="/insights/ai-governance-australia/">Read it</a></p>
   </aside>
 
+  <section class="offers" id="offers" aria-labelledby="offers-h">
+    <div class="grid head">
+      <h2 id="offers-h" data-reveal>Fixed-price offers</h2>
+      <p data-reveal style="--n:1">Two short pieces of work with a fixed scope and a fixed end. You know the price before we start.</p>
+    </div>
+    <div class="grid svc3">
+      <article class="svc" data-reveal style="--n:0">
+        <h3>Claude readiness review</h3>
+        <p class="svc__desc">In two weeks, find out if your Claude prototype is ready for production, and what to fix if it is not.</p>
+        <ul><li>Accuracy tested on your own records</li><li>Security, running cost and compliance checked</li><li>A written report and a costed fix plan you keep</li><li>Fee credited in full if we do the fixes within 60 days</li></ul>
+        <a class="svc__more" href="/services/claude-readiness-review/">More about the readiness review</a>
+      </article>
+      <article class="svc" data-reveal style="--n:1">
+        <h3>Brain map</h3>
+        <p class="svc__desc">In two weeks, a plan for one source of truth that your people, AI tools and dashboards can all query.</p>
+        <ul><li>One slow job chosen, with its sources and keys mapped</li><li>Time and steps for that job measured as they are today</li><li>Test questions written from your own work</li><li>A fixed quote to build it on your cloud</li></ul>
+        <a class="svc__more" href="/services/data-platforms/">How we build data platforms</a><a class="svc__more" href="/insights/single-source-of-truth-small-business/">Why one source of truth matters</a>
+      </article>
+    </div>
+  </section>
+
   <section class="how" id="how" aria-labelledby="how-h">
     <div class="how__hero">
       <picture><source srcset="art/how-stairs.webp" type="image/webp"><img src="art/how-stairs.jpg" alt="A concrete staircase at dusk rising towards one warm light" width="1536" height="1024" loading="lazy" data-parallax="0.15"></picture>
@@ -598,6 +638,7 @@ button.button { border: 0; border-radius: 0; font-family: inherit; cursor: point
     <p class="contact__or">Or email us directly</p>
     <a class="mail" href="mailto:hello@beyondzenith.com.au?subject=Enquiry%20from%20beyondzenith.com.au"><span class="line"><span>hello@</span></span><span class="line"><span>beyondzenith.com.au</span></span></a>
     <p class="contact__book"><a class="button" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0Q-iutD1pk1toEbJx2ahSvPITM4Q38YPNPTZ3CwWUj28ZRpMmdRlcdUXIoaAjZFxw9URRS7IpS" rel="noopener">Book a 30-minute call</a></p>
+    <p class="contact__gpt"><a href="https://chatgpt.com/b/beyond-zenith" rel="noopener">Ask about us in ChatGPT</a></p>
     <div class="contact__links">
       <a href="https://www.linkedin.com/in/anastasm" rel="noopener">LinkedIn</a>
       <a href="#top">Back to top</a>

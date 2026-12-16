@@ -39,6 +39,22 @@ Architecture, delivery planning and an honest second opinion before you commit t
 More about technical advisory
 Recent talk Shipping with AI, Nintex Melbourne, 11 November 2026. Read the talk notes
 Latest article Lean AI governance for Australian financial services. Read it
+## Fixed-price offers
+Two short pieces of work with a fixed scope and a fixed end. You know the price before we start.
+### Claude readiness review
+In two weeks, find out if your Claude prototype is ready for production, and what to fix if it is not.
+- Accuracy tested on your own records
+- Security, running cost and compliance checked
+- A written report and a costed fix plan you keep
+- Fee credited in full if we do the fixes within 60 days
+More about the readiness review
+### Brain map
+In two weeks, a plan for one source of truth that your people, AI tools and dashboards can all query.
+- One slow job chosen, with its sources and keys mapped
+- Time and steps for that job measured as they are today
+- Test questions written from your own work
+- A fixed quote to build it on your cloud
+How we build data platformsWhy one source of truth matters
 ## How we work
 Short cycles, visible progress, and nothing you can’t see or take with you.
 ### First, we listen.
@@ -70,6 +86,7 @@ A few lines are enough. We’ll come back with questions, or a time to talk.
 Or email us directly
 hello@beyondzenith.com.au
 Book a 30-minute call
+Ask about us in ChatGPT
 LinkedIn Back to top
 
 ---
