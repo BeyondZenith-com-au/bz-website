@@ -49,7 +49,7 @@
       },
       "mainEntityOfPage": "https://beyondzenith.com.au/insights/shipping-with-ai/",
       "datePublished": "2026-11-20",
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-16",
       "image": "https://beyondzenith.com.au/brand/og-image.jpg"
     },
     {
@@ -124,37 +124,37 @@
     <div class="grid">
       <h2 id="questions-h">Four questions to take back to your team</h2>
       <div class="s-body"><ol class="steps"><li><h3>What business number will judge this work, and who agreed to it?</h3><p>Test it on real data, not a demo.</p></li><li><h3>What has to be true about your data and your controls before this goes to production?</h3></li><li><h3>Is your customer paying for hours, or for the result?</h3></li><li><h3>Where did AI change how the work gets done, not just how fast?</h3><p>A bot that answers handbook questions might cut tickets. If no workflow changes, park it.</p></li></ol>
-<p>If you can’t answer one of these, that’s your next piece of work. It’s probably not a prompt.</p></div>
+<p>If you can’t answer one of these, that’s your next piece of work, and it is probably not a prompt. Our <a class="link" href="/services/ai-consulting/">AI consulting</a> starts with the first question: we choose the use case and test it on your own data.</p></div>
     </div>
   </section>
   <section class="s-sec" aria-labelledby="prompt-h">
     <div class="grid">
       <h2 id="prompt-h">The “deeper, not bigger” prompt</h2>
-      <div class="s-body"><p class="soft">This idea comes from Felix Rieseberg’s post, <a class="link" href="https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/" rel="noopener">How to be more ambitious: A tutorial for humans with models</a>. Read the original. It’s worth it.</p>
-<p class="soft">The idea is simple. Don’t ask AI for a bigger version of your task. Ask it for a deeper one. Here’s my version of the prompt:</p>
+      <div class="s-body"><p class="soft">This idea comes from Felix Rieseberg’s post, <a class="link" href="https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/" rel="noopener">How to be more ambitious: A tutorial for humans with models</a>. Read the original post for the full method.</p>
+<p class="soft">The idea: ask AI for a deeper version of your task, with more expert method and more checks, and keep the scope the same. Here’s my version of the prompt:</p>
 <figure class="prompt"><figcaption class="prompt__bar"><span>Prompt</span><button class="prompt__copy" type="button" aria-label="Copy the prompt" hidden>Copy</button></figcaption><pre class="prompt__text" id="deeper-prompt" tabindex="0"><code>Don't make this task bigger. Make it deeper. Before you start, answer these four questions:
 1. What would a real expert in this field do here that I haven't asked for?
 2. What raw data or source material would they start from, instead of a summary?
 3. What methods and tools would they use?
 4. How would we know the result is right, without taking your word for it? Name a test, a check or a source.
 Then rewrite my request so it asks for exactly that. Show me the rewrite before you start.</code></pre><span class="sr-only" role="status" aria-live="polite"></span></figure>
-<p>The last question matters most. Don’t let the AI mark its own homework.</p></div>
+<p>The last question matters most, because it stops the AI from marking its own homework. Our <a class="link" href="/services/claude-readiness-review/">Claude readiness review</a> uses the same idea on a prototype: we test it on your data before go-live.</p></div>
     </div>
   </section>
   <section class="s-sec" aria-labelledby="spec-h">
     <div class="grid">
       <h2 id="spec-h">Write the spec first</h2>
-      <div class="s-body"><p>AI writes code fast. So the expensive mistake isn’t slow code any more. It’s fast code for the wrong thing.</p>
+      <div class="s-body"><p>AI writes code fast, so the expensive mistake now is fast code for the wrong thing.</p>
 <p class="soft">Spec-driven development changes the order. You write the spec first: what the feature must do, who it’s for, and how you’ll know it works. A person reviews the spec before any code exists. Then the agent plans the work and writes the code against the spec.</p>
-<p class="soft">If the business outcome isn’t in the spec, the AI won’t build towards it.</p>
-<p class="soft">Tools worth a look: <a class="link" href="https://github.com/github/spec-kit" rel="noopener">Spec Kit</a> and <a class="link" href="https://github.com/Fission-AI/OpenSpec" rel="noopener">OpenSpec</a>.</p></div>
+<p class="soft">If the business outcome isn’t in the spec, the AI won’t build towards it. Before a large build, our <a class="link" href="/services/technical-advisory/">technical advisory</a> helps you write that outcome down.</p>
+<p class="soft">Tools worth a look: <a class="link" href="https://github.com/github/spec-kit" rel="noopener">Spec Kit</a> and <a class="link" href="https://github.com/Fission-AI/OpenSpec" rel="noopener">OpenSpec</a>. I wrote more in <a class="link" href="/insights/spec-driven-development/">spec-driven development with AI</a>, with the three rules we use.</p></div>
     </div>
   </section>
   <section class="s-sec" aria-labelledby="data-h">
     <div class="grid">
       <h2 id="data-h">Sort the data out before the AI</h2>
       <div class="s-body"><p>If your data’s a mess, AI gives you confident answers from bad records.</p>
-<p class="soft">A medallion setup is a simple way to think about it. Bronze is the raw data as it lands. Silver is cleaned up and matched. Gold is what the business actually uses. <a class="link" href="https://www.databricks.com/blog/what-is-medallion-architecture" rel="noopener">Databricks explains it well</a>.</p></div>
+<p class="soft">A medallion setup is a simple way to think about it. Bronze is the raw data as it lands. Silver is cleaned up and matched. Gold is what the business actually uses. <a class="link" href="https://www.databricks.com/blog/what-is-medallion-architecture" rel="noopener">Databricks explains it well</a>. Our <a class="link" href="/services/data-platforms/">data platforms</a> work builds these layers in your own AWS account.</p></div>
     </div>
   </section>
 

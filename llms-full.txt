@@ -761,21 +761,21 @@ Test it on real data, not a demo.
 ### Is your customer paying for hours, or for the result?
 ### Where did AI change how the work gets done, not just how fast?
 A bot that answers handbook questions might cut tickets. If no workflow changes, park it.
-If you can’t answer one of these, that’s your next piece of work. It’s probably not a prompt.
+If you can’t answer one of these, that’s your next piece of work, and it is probably not a prompt. Our AI consulting starts with the first question: we choose the use case and test it on your own data.
 ## The “deeper, not bigger” prompt
-This idea comes from Felix Rieseberg’s post, How to be more ambitious: A tutorial for humans with models. Read the original. It’s worth it.
-The idea is simple. Don’t ask AI for a bigger version of your task. Ask it for a deeper one. Here’s my version of the prompt:
+This idea comes from Felix Rieseberg’s post, How to be more ambitious: A tutorial for humans with models. Read the original post for the full method.
+The idea: ask AI for a deeper version of your task, with more expert method and more checks, and keep the scope the same. Here’s my version of the prompt:
 Prompt
 Don't make this task bigger. Make it deeper. Before you start, answer these four questions: 1. What would a real expert in this field do here that I haven't asked for? 2. What raw data or source material would they start from, instead of a summary? 3. What methods and tools would they use? 4. How would we know the result is right, without taking your word for it? Name a test, a check or a source. Then rewrite my request so it asks for exactly that. Show me the rewrite before you start.
-The last question matters most. Don’t let the AI mark its own homework.
+The last question matters most, because it stops the AI from marking its own homework. Our Claude readiness review uses the same idea on a prototype: we test it on your data before go-live.
 ## Write the spec first
-AI writes code fast. So the expensive mistake isn’t slow code any more. It’s fast code for the wrong thing.
+AI writes code fast, so the expensive mistake now is fast code for the wrong thing.
 Spec-driven development changes the order. You write the spec first: what the feature must do, who it’s for, and how you’ll know it works. A person reviews the spec before any code exists. Then the agent plans the work and writes the code against the spec.
-If the business outcome isn’t in the spec, the AI won’t build towards it.
-Tools worth a look: Spec Kit and OpenSpec.
+If the business outcome isn’t in the spec, the AI won’t build towards it. Before a large build, our technical advisory helps you write that outcome down.
+Tools worth a look: Spec Kit and OpenSpec. I wrote more in spec-driven development with AI, with the three rules we use.
 ## Sort the data out before the AI
 If your data’s a mess, AI gives you confident answers from bad records.
-A medallion setup is a simple way to think about it. Bronze is the raw data as it lands. Silver is cleaned up and matched. Gold is what the business actually uses. Databricks explains it well.
+A medallion setup is a simple way to think about it. Bronze is the raw data as it lands. Silver is cleaned up and matched. Gold is what the business actually uses. Databricks explains it well. Our data platforms work builds these layers in your own AWS account.
 ## Let’s talk
 Want to talk about shipping AI in your business? Get in touch.
 Start a conversationhello@beyondzenith.com.au
@@ -825,10 +825,10 @@ Title: Lean AI governance for financial services · Beyond Zenith
 
 Home / Insights / Lean AI governance
 # Lean AI governance: a practical framework for Australian financial services
-Most mid-sized financial services businesses already use AI. Staff use chat tools. Suppliers add AI to products you already pay for. A team wants to put an AI feature in front of customers.
+Staff use AI chat tools, suppliers add AI to products you already pay for, and teams want to put AI features in front of customers. This lean framework helps a mid-sized Australian financial services firm control that use.
 By Anastas Manojlovski · 20 November 2026
-The pressure goes two ways. The business wants to move faster. The risk team cannot approve what it cannot see. Without governance, AI work either stops or happens without control.
-AI governance fixes that. It does not need a large team or a 40-page policy. It needs clear decisions, made once and applied every time.
+The business wants to move faster with AI, and the risk team cannot approve what it cannot see. Without governance, AI work either stops or goes ahead without control.
+Governance for a mid-sized firm can be small: clear decisions, made once and applied every time.
 Here is the lean framework that we use. It has seven areas. Start with the essentials in each area, then add detail as your AI use grows.
 ## Which rules apply?
 Australia has no single AI law for financial services. The rules that apply to your AI are mostly the rules that already apply to your business:
@@ -837,7 +837,7 @@ Australia has no single AI law for financial services. The rules that apply to y
 - The Financial Accountability Regime (FAR) requires clear accountability. Each AI system and its risks should map to a named senior executive.
 - ASIC obligations for licensees apply to AI the same as any other process. For example, you must still provide services efficiently, honestly and fairly.
 - The Privacy Act applies to any personal information that AI reads, stores or produces. From 10 December 2026, privacy policies must explain when a computer program uses personal information to make, or substantially help to make, decisions that significantly affect people.
-The Australian Government has also consulted on mandatory guardrails for AI in high-risk settings. A framework that you build now prepares you for whatever comes next.
+The Australian Government has also consulted on mandatory guardrails for AI in high-risk settings. If those guardrails become law, it is easier to update a framework that you already have than to start a new one.
 If you operate in more than one country, for example Australia, New Zealand and the United Kingdom, build one framework. Then map each country's rules to it. Do not run three separate frameworks.
 ## 1. Purpose and accountability
 - Say why you use AI. Write down how AI supports your strategy and your values. This guides every later decision.
@@ -845,7 +845,7 @@ If you operate in more than one country, for example Australia, New Zealand and 
 - Give each AI system a named owner, and map the risks to the executive who is accountable under FAR.
 - Define roles: who approves new uses, who manages the risks, and who reports to the board.
 ## 2. Know your AI: inventory and risk
-- Keep an AI register. List each AI system and tool, its owner, what it does, and the data it uses. Include supplier products with AI features.
+- Keep an AI register. List each AI system and tool, its owner, what it does, and the data it uses. Include supplier products with AI features. If you are not sure which uses to put on the register first, our AI consulting team helps you choose and test the first use case.
 - Assess the risk of each use. Use a simple AI risk assessment, with a plan to monitor, report and fix the risks.
 - Assess the impact on customers. Before a customer-facing launch, ask what harm it could cause and to whom.
 - Check for bias and fairness, with extra care for vulnerable customers.
@@ -858,12 +858,12 @@ If you operate in more than one country, for example Australia, New Zealand and 
 - Approved connectors. List which systems AI tools can connect to, for example Jira or Confluence, and which they cannot.
 ## 4. Data and security
 - Classify and label your data, so staff know what can go into which AI tool.
-- Control where data goes. Decide where AI can process your data, and manage cross-border disclosure. For example, on Amazon Bedrock you can keep Claude requests between AWS regions in Australia.
-- Update your security controls for AI: access, logging, and protection against new attacks such as prompt injection.
+- Control where data goes. Decide where AI can process your data, and manage cross-border disclosure. For example, on Amazon Bedrock you can keep Claude requests between AWS regions in Australia. Our data platforms keep this data in your own AWS account.
+- Update your security controls for AI: access, logging, and protection against new attacks such as prompt injection. Our Claude readiness review tests a prototype for these risks in two weeks, before go-live.
 - Tell customers how you use AI with their data. Write a customer AI data policy, and update your terms and conditions where needed.
 ## 5. Build, launch and change
 - One end-to-end process to design, build, test and launch AI systems.
-- A pre-launch checklist that every AI system passes before go-live.
+- A pre-launch checklist that every AI system passes before go-live. For a Claude project, start from our eight checks before go-live.
 - Be open about AI-generated content. Tell customers when they deal with AI, or when AI produced the content that they see.
 - Plan changes to the AI system and to the framework itself. Do not change them ad hoc.
 - Plan the exit. Know how to turn off, replace or move each AI system.
@@ -883,10 +883,10 @@ Quarterly Staff training, testing reports, supplier terms review
 Six-monthly Supplier audits, framework review
 Before every launch Risk assessment, customer impact assessment, pre-launch checklist
 ## Start lean, then grow
-You do not need all of this on day one. A one-page AI register, named owners, a list of approved tools and clear data rules already put you ahead of most businesses. They also unblock your teams, because the rules are clear.
+You do not need all of this on day one. A one-page AI register, named owners, a list of approved tools and clear data rules are enough to start. They also unblock your teams, because the rules are clear.
 ## Want a head start?
-We help mid-sized financial services businesses set up lean AI governance and validation frameworks, so they can launch customer-facing AI with confidence and protect the company's reputation. We bring templates, not a blank page, and we fit them to your size and your regulators.
-Talk to us about a framework for your business. See also Claude for business: what to check before your prototype goes live.
+We help mid-sized financial services businesses set up lean AI governance and validation frameworks, before they launch customer-facing AI. We start from our own templates and fit them to your size and your regulators. See how we work with financial services firms, including the controls that CPS 230 reviews ask suppliers for.
+Talk to us about a framework for your business. See also Claude for business: what to check before your prototype goes live. For an example in insurance broking, read AI for claims and renewals.
 Sources: APRA, CPS 230 and CPS 234 (apra.gov.au/standards); consult.industry.gov.au/ai-mandatory-guardrails.
 Anastas Manojlovski
 Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
@@ -902,17 +902,17 @@ Title: Claude for business: checks before go-live · Beyond Zenith
 
 Home / Insights / Claude for business
 # Claude for business: what to check before your prototype goes live
-A Claude prototype can work in a week. That is the easy part. The hard part is the day after, when staff or customers start to depend on it.
+A Claude prototype can work in a week. The risk starts when staff or customers depend on it. These are the eight checks we run before it goes live.
 By Anastas Manojlovski · 20 November 2026
-Here is what we check before a Claude project goes live. Almost none of it is about the prompt.
+Here is what we check before a Claude project goes live. Most of the checks are about data, security, cost and support, and few are about the prompt.
 ## 1. Use the right plan or platform
 Is there a business account for Claude? Yes. There are two ways to use Claude at work, and they suit different jobs.
 - For your staff to use Claude directly, Anthropic offers Team (for teams of 2 to 150 people) and Enterprise plans. On both, Anthropic's pricing page says there is "no model training on your content by default".
 - For Claude inside your own product or systems, you call Claude through an API: the Claude API from Anthropic, or a cloud platform such as Amazon Bedrock.
 A prototype often starts on a personal account. Move it to a business plan or your own cloud account before real data goes in.
 ## 2. Why we recommend Amazon Bedrock
-We are an AWS-first company. For most businesses that build Claude into their own systems, we recommend Amazon Bedrock. Here is why.
-- It runs in your own AWS account. Your AI sits next to your data and your systems, under the same account structure, billing and controls that your team already manages.
+We are an AWS-first company. For most businesses that build Claude into their own systems, we recommend Amazon Bedrock, for these reasons.
+- It runs in your own AWS account. Your AI sits next to your data and your systems, under the same account structure, billing and controls that your team already manages. Our data platforms work sets up that account, with access and logging, as code.
 - You use the security controls that you already know. Access is controlled with AWS IAM, so you decide exactly who and what can call each model. AWS CloudTrail records the calls, so you have an audit trail.
 - Your prompts stay away from the model provider. AWS says Bedrock "does not share your content with model providers". Anthropic does not see your prompts or outputs.
 - You can keep requests in Australia with the Australian routing option (see the next section).
@@ -929,7 +929,7 @@ If your data must stay in Australia, use the Australian option. Then confirm whe
 Also check the data retention settings. Some of the newest Claude models on Bedrock need a mode where AWS can keep prompts and outputs "for up to 30 days" for human review. Check this for the model you choose.
 ## 4. Measure accuracy on your own data
 A demo shows that Claude can get the answer right. Production needs to know how often it does.
-Collect real examples from your business, with the answers a person would accept. Run them before go-live, and again every time the prompt, the data or the model changes. Write down the result. "It looked good in testing" is not a number.
+Collect real examples from your business, with the answers a person would accept. Run them before go-live, and again every time the prompt, the data or the model changes. Write down the result as a number. For a brokerage example, read how we test AI on claims emails before go-live.
 ## 5. Security: more than a password
 AI adds new ways for things to go wrong. Before go-live, check that:
 - The AI can reach only what the job needs. If it can read your whole SharePoint or send email, ask why.
@@ -953,10 +953,10 @@ AI models change fast. Anthropic released three new Claude models between 22 Sep
 - monitoring of accuracy, errors, response time and cost
 - a process for model upgrades: test the new model on your examples before you switch
 - a plan for incidents: how you turn the feature off, tell users and fix it.
-How we help: we can run and support your AI features after go-live, or set up the monitoring and processes for your own team.
+How we help: we can run and support your AI features after go-live, or set up the monitoring and processes for your own team. Our delivery teams do this for a capped monthly budget.
 ## Get a second opinion before go-live
 Our Claude readiness review checks your prototype for accuracy, security, cost and compliance in two weeks, and gives you a written fix plan.
-Not sure which platform, or where to start? Talk to us. We'll give you a straight answer, even if the answer is "not yet".
+Not sure which platform, or where to start? Our AI consulting helps you choose the first use case and test it on your own data. Talk to us. We'll give you a straight answer, even if the answer is "not yet".
 Sources: Anthropic pricing (claude.com/pricing); AWS Bedrock User Guide: cross-Region inference, geographic cross-Region inference, data protection and data retention; Anthropic newsroom.
 Anastas Manojlovski
 Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
@@ -977,7 +977,7 @@ By Anastas Manojlovski · 26 November 2026
 Short answer. Start with the work that reads and sorts: claims emails, renewal preparation and certificates of currency. Let AI draft and sort, and let a person approve. A first working flow can be tested within two weeks on test data. Keep client data in your own cloud account in Australia, and never put it into a public chatbot.
 ## The question behind the question
 Brokers ask two questions together. “Can AI take over claims triage, renewals and certificates?” And straight after: “Is our client data safe if we do?” Both are right. The value is in the volume of emails and documents. The risk is the same client data.
-So the question is not “should we use AI?” It is “which job do we give it first, and what must stay with a person?”
+So you must choose two things: which job AI does first, and which decisions stay with a person. If you are not sure which job to start with, our AI consulting work starts there: we choose one use case and test it on your own data.
 ## Three places to start
 ### 1. Claims emails and documents
 AI reads each new claim email and its attachments. It finds the client and the policy, takes out the key facts (date, type of loss, amount), files the email to the right client, and drafts an acknowledgement. A person checks and sends.
@@ -996,14 +996,14 @@ Clients ask for a certificate or a change, and get an answer from a portal witho
 - Watch for: the certificate must come from your broking system’s data, not from text that AI writes. AI helps with the request. The system produces the document.
 ## Five rules to keep client data safe
 - No public chatbots. The OAIC recommends that organisations do not put personal information into publicly available AI tools. Use a business AI service that you control.
-- Your own cloud account, in Australia. For example, Claude on Amazon Bedrock with the Australian profile keeps requests in Sydney and Melbourne. Bedrock does not store your prompts or use them to train models. Some new models need data sharing with the model provider, so check that setting and turn it off.
+- Your own cloud account, in Australia. For example, Claude on Amazon Bedrock with the Australian profile keeps requests in Sydney and Melbourne. Bedrock does not store your prompts or use them to train models. Some new models need data sharing with the model provider, so check that setting and turn it off. Before real client data goes in, run our eight checks before a Claude prototype goes live, because data location and retention settings differ for each model.
 - A person approves anything that leaves the brokerage. AI drafts and sorts. A person sends to clients and insurers.
-- Log every AI action. Record what the AI read, what it suggested and who approved it. Insurers, auditors and clients now ask for this.
+- Log every AI action. Record what the AI read, what it suggested and who approved it. Insurers, auditors and clients now ask for this. These logs are also part of a lean AI governance framework, if your licence holder or your insurers ask how you control AI.
 - Update your privacy policy. From 10 December 2026, if a computer program makes or informs decisions that significantly affect people, your privacy policy must say so. Check with your adviser whether your AI flows are covered.
 ## What moves the price
 - The number of inboxes and email types. One shared claims inbox is simpler than ten brokers’ personal inboxes.
-- Access to your broking system. AI needs client and policy data to match emails correctly.
-- The state of your records. Duplicate clients and missing policy numbers lower accuracy.
+- Access to your broking system. AI needs client and policy data to match emails correctly. Our Australian broking systems data shows which vendors publish an API.
+- The state of your records. Duplicate clients and missing policy numbers lower accuracy. Our data platforms work matches and cleans client records before AI uses them.
 - How much a person must check. More checks at the start, fewer once accuracy is measured.
 - Security and audit needs. Logs, access control and data location add work, and they are what makes the system safe to use.
 ## How to get to a fixed answer
@@ -1076,8 +1076,8 @@ Only one vendor in this table publishes API documentation openly. Two major syst
 - WinBEAT NEXT. Ebix lists external API integrations as a roadmap item. Until then, integration goes through the links Ebix supports, such as Sunrise Exchange, premium funders and document management.
 - JAVLN. JAVLN offers documented APIs to synchronise policy, customer and claims data between systems.
 ## What it means for an owner-led brokerage
-- Ask your vendor about API access before you plan. Ask what data you can read, what you can write, what it costs, and what security checks they need.
-- Keep the connection to the broking system small and separate. If the vendor’s API changes, only that one part changes.
+- Ask your vendor about API access before you plan. Ask what data you can read, what you can write, what it costs, and what security checks they need. Our technical advisory discovery checks this with your vendor before you commit.
+- Keep the connection to the broking system small and separate. If the vendor’s API changes, only that one part changes. Our data platforms work builds this connection in your own cloud account, so you control it.
 - Do not move trust money out of the broking system. Send summaries to Xero and read-only copies to your CRM. See how to connect your broking system to Xero and your CRM.
 - Compare build, buy and connect. Many brokerages don’t need a new system. See what a broker system costs in Australia.
 ## Method and limits
@@ -1089,7 +1089,7 @@ Only one vendor in this table publishes API documentation openly. Two major syst
 ## How to cite this page
 You may quote the figures on this page with a link to it, and to the original source of each figure.
 Beyond Zenith Software, “Australian broking systems in 2026: the market and the platforms”, 4 December 2026, https://beyondzenith.com.au/insights/australian-broking-systems-2026/
-Planning an integration with your broking system? Talk to us. See also software and data for insurance brokers.
+Planning an integration with your broking system? Talk to us. If you want AI on top of your broking data, read where AI helps a brokerage first. See also software and data for insurance brokers.
 Sources: NIBA, “Data to Direction: Insights from the General Insurance Broking Profession”, June 2026; Insurance Business, “Nearly half of Australia’s general insurance running through brokers”, 3 June 2026; Insurance Business, “Steadfast lifts profit as broker network heads for new ownership”, 26 August 2026; Insurance Business, “Steadfast Technologies introduces new app to enhance broker efficiency”, 8 August 2024; Steadfast Technologies, “Steadfast Apps FAQs”; Ebix Australia, WinBEAT; Ebix Australia, WinBEAT NEXT; Duck Creek, “Partner: Ebix Australia”; JAVLN, Platform; JAVLN Developer Portal; BAIS Group. All pages accessed 4 December 2026.
 Anastas Manojlovski
 Managing Director, Beyond Zenith Software. Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021 he has built and led teams that deliver cloud, data and AI platforms for Australian businesses.
@@ -1107,10 +1107,10 @@ Home / Insights / Connect your broking system
 # How to connect your broking system to Xero and your CRM
 Your broking system, CRM and Xero each hold part of the client. What each system should own, and three ways to connect them.
 By Anastas Manojlovski · 26 November 2026
-Short answer. Keep your broking system as the source of truth for clients, policies and trust money. Send Xero one summary journal each day, and give your CRM a read copy of each client. A first version usually takes four to six weeks. The hard part is not Xero. It is how you get data out of your broking system.
+Short answer. Keep your broking system as the source of truth for clients, policies and trust money. Send Xero one summary journal each day, and give your CRM a read copy of each client. A first version usually takes four to six weeks. Most of the work is in getting data out of your broking system. The Xero side is simpler.
 ## The question behind the question
 Brokers describe it in the same words: a “spaghetti mess”. The broking system, the CRM, Xero, Outlook and the phone system each hold part of the client. Month-end journals go into Xero by hand. Collections and cash-flow forecasts are not automatic. Certificates of currency and endorsements wait for a person to copy data from one screen to another.
-So the question is not “can these systems talk?” Most can. The question is “what should each system own, and which connection is safe enough for client money?”
+Most of these systems can share data. So you must decide what each system owns, and which connection is safe enough for client money.
 ## What stays where
 Decide this first. Most integration problems come from two systems that both think they own the same data.
 Data Owner (source of truth) Other systems get
@@ -1135,16 +1135,16 @@ The broking system exports a report each day. A small job reads the file, checks
 ### 3. Direct API integration
 A small integration service, in your own cloud account, reads from the broking system’s API and writes to Xero and the CRM.
 - Cost: see the table in what a broker system costs. A first version is usually in the $20k–45k range.
-- Good for: daily journals, client sync, collections and cash-flow reports, and anything you want to automate later with AI.
+- Good for: daily journals, client sync, collections and cash-flow reports, and anything you want to automate later with AI, for example claims emails and renewal preparation.
 - Watch for: API access. Ask your broking system vendor early what they allow, and what security checks they need.
 ## What moves the effort
 - Access to the broking system. This differs a lot between systems. JAVLN publishes its API documentation on a public developer portal. Steadfast offers an INSIGHT API, and its new full API will be available through a new API marketplace. WinBEAT interfaces with most industry providers. Ask your vendor what applies to you.
-- Platform changes. INSIGHT is becoming Steadfast Apps. Steadfast says some existing API integrations may need to be reviewed and updated, and it recommends waiting for its new API before you change an integration. Design the integration so that the connection to the broking system is one small part you can change.
+- Platform changes. INSIGHT is becoming Steadfast Apps. Steadfast says some existing API integrations may need to be reviewed and updated, and it recommends waiting for its new API before you change an integration. Design the integration so that the connection to the broking system is one small part you can change. Our broking systems data page tracks what each vendor says about API access.
 - Xero’s limits. Xero allows 60 API calls a minute and 5,000 a day for each organisation. Send summaries, not every transaction.
 - The state of your data. Duplicate clients and different spellings across systems must be matched first.
 - Who signs off. Every journal that reaches Xero needs an owner who checks it, at least for the first months.
 ## How to get to a fixed answer
-- Discovery session. We map your systems, your data flows and who owns what. We check API access with your vendor. You get a short plan and a fixed estimate.
+- Discovery session. We map your systems, your data flows and who owns what. We check API access with your vendor. You get a short plan and a fixed estimate. See technical advisory for what the session covers.
 - Clickable prototype or one working flow. Within two weeks, for example the daily journal into a test Xero organisation. If you go ahead, the cost is credited against the build.
 - First version. The agreed flows, with logs, alerts and a check before anything posts to Xero. We show it in a demo before each invoice.
 ## Questions brokers ask
@@ -1158,7 +1158,7 @@ Steadfast says some existing API integrations may need to be reviewed and update
 Usually not. The CRM gets a read copy of each client from the broking system, so your team sees the same details everywhere.
 ### Is Zapier or Make enough?
 For simple, low-risk flows, yes. For money and client data, use a connection that checks each step, logs it, and alerts a person when something fails.
-Want to see what your systems can share? Talk to us. See also what a broker system costs and data and integration platforms.
+Want to see what your systems can share? Talk to us. See also what a broker system costs and data and integration platforms. If you want a team to run the connections after go-live, see delivery teams.
 Sources: Steadfast Technologies, “Steadfast Apps FAQs”; Ebix Australia, WinBEAT; JAVLN Developer Portal; JAVLN, “Trust accounting and financial management for insurance brokers”; Xero Developer, “Limits”; Corporations Act 2001, Part 7.8 (general reference).
 Anastas Manojlovski
 Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
@@ -1179,7 +1179,7 @@ By Anastas Manojlovski · 26 November 2026
 Short answer. Most owner-led brokerages do not need a new broking system. They need the systems they already have to work together. Connecting those systems usually costs $20k–45k for a first version, built in four to six weeks. A full custom build costs more and takes longer. Your final estimate comes after a discovery session.
 ## The question behind the question
 When brokers ask us what a system costs, they usually describe the same problem. The broking system, the CRM, Xero and Outlook do not talk to each other. Staff type the same data twice. Month-end journals are done by hand. Certificates of currency and endorsements wait for a person.
-So the real question is not “what does software cost?” It is “which of three paths fixes this, and what does each one cost?”
+So you need to know which of three paths fixes this, and what each one costs.
 ## Three paths
 ### 1. Buy and configure
 You keep or change your broking system (for example WinBEAT or Steadfast Insight) and use its own features and add-ons.
@@ -1187,7 +1187,7 @@ You keep or change your broking system (for example WinBEAT or Steadfast Insight
 - Good for: standard broking work, when the vendor’s workflow fits how you work.
 - Watch for: the gaps between systems stay. The licence cost grows with every new staff member.
 ### 2. Connect and build around your broking system
-You keep your broking system. We connect it to your CRM, Xero and email, and build the missing parts on top: a client portal, renewal workflows, document handling, AI on your own data.
+You keep your broking system. We connect it to your CRM, Xero and email, and build the missing parts on top: a client portal, renewal workflows, document handling, AI on your own data. To see how the connection to Xero and your CRM works, read how to connect your broking system. For where AI helps first, read AI for claims and renewals.
 - Cost: see the table below. This is where most of our broker work sits.
 - Good for: brokerages that are happy with their broking system, but lose time between systems.
 - Watch for: access to the broking system’s data. Some systems give a full API, some give exports only, and some limit access. We check this in the discovery session, before you commit.
@@ -1203,15 +1203,15 @@ Clickable prototypeUp to 2 weeks1 developer, 1 designer, tech lead review$5k–1
 First version, built around your broking system4–6 weeks2 developers, part-time tech lead$20k–45k
 Larger integration or full build2–4 months2–3 developers, part-time tech lead$40k–150k
 Ongoing teamEach monthSized to your budgetFrom $5k a month
-We are Australian-led, with developers working Australian business hours.
+We are Australian-led, with developers working Australian business hours. The ongoing option is a delivery team with a capped monthly budget.
 ## What moves the price
-- Access to your data. A broking system with a good API costs less to connect than one that gives exports only.
+- Access to your data. A broking system with a good API costs less to connect than one that gives exports only. Our broking systems data page shows which vendors publish an API.
 - The number of systems. Each extra system (CRM, accounting, email, insurer portals) adds work.
 - The state of your data. Duplicate clients and missing fields must be fixed before automation works.
 - Compliance and security. Audit logs, access control and where data is stored add work, and insurers and clients now ask about them.
 - How clear the requirements are. This is the biggest driver. Unclear requirements make every estimate wide.
 ## How to turn a range into a fixed price
-- Discovery session. We learn your systems, your data and the problem. You get a short plan and a fixed estimate.
+- Discovery session. We learn your systems, your data and the problem. You get a short plan and a fixed estimate. Our technical advisory page explains what the session covers.
 - Clickable prototype. Within two weeks, you see the main screens and test them with your team. If you go ahead, the prototype cost is credited against the build.
 - First version. We build it around your broking system, and show it in a demo before each invoice.
 ## Questions brokers ask
@@ -1239,9 +1239,9 @@ Title: Spec-driven development with AI · Beyond Zenith
 
 Home / Insights / Spec-driven development
 # Spec-driven development: write the spec before the AI writes the code
-AI writes code fast. So the expensive mistake isn't slow code any more. It's fast code for the wrong thing.
-By Anastas Manojlovski · 20 November 2026 · Updated 26 November 2026
-More and more developers are moving to spec-driven development to fix that. I talked about it at the Shipping with AI meetup at Nintex. This is the longer version.
+AI writes code fast, so the expensive mistake now is fast code for the wrong thing.
+By Anastas Manojlovski · 20 November 2026 · Updated 16 December 2026
+Spec-driven development is one way to fix that. I talked about it at the Shipping with AI meetup at Nintex. This is the longer version.
 ## What is spec-driven development?
 GitHub puts it simply: "Instead of coding first and writing docs later, in spec-driven development, you start with a (you guessed it) spec."
 The spec says what the feature must do, who it is for, and how you will know it works. A person reviews it before any code exists. Then an AI coding agent, such as Claude Code, plans the work and writes the code against the spec. GitHub calls the spec "a contract for how your code should behave".
@@ -1264,15 +1264,15 @@ She also describes three levels: spec-first (write the spec for the task), spec-
 ## Our three rules
 Put the business outcome in the spec. "Add a claims triage screen" is a task. "Reply to every new claim within four hours, measured from the claim log" is an outcome. (This is an illustration.) The AI builds towards what the spec says, so put the outcome there.
 Keep each spec small. One change, one spec. A spec that takes an hour to review will not get reviewed.
-Turn acceptance criteria into tests. Write criteria that a test can check, for example "given …, when …, then …". Then a test checks the agent's work. Don't let the AI mark its own homework.
+Turn acceptance criteria into tests. Write criteria that a test can check, for example "given …, when …, then …". Then a test checks the agent's work, and the AI does not mark its own homework. Our Claude readiness review uses the same idea to check an AI prototype before go-live.
 ## Specs and client data
-Clients now ask how a supplier keeps their data safe while AI writes the code. Our answer starts with the spec. We build the first prototype on test data, so stakeholders can comment early and nothing real is at risk. The spec also says how the real system gets access to personal information: who can see it, where it is stored, and how each access is logged. We build that access process before any real client data goes in.
+Clients now ask how a supplier keeps their data safe while AI writes the code. Our answer starts with the spec. We build the first prototype on test data, so stakeholders can comment early and nothing real is at risk. The spec also says how the real system gets access to personal information: who can see it, where it is stored, and how each access is logged. We build that access process before any real client data goes in. Our data platforms work builds it in your own AWS account.
 ## What are the advantages?
 - People agree on what to build before the code exists, when changes are cheap.
 - The agent works from a short, clear spec.
 - The spec stays as a record of why the code does what it does.
 - Reviews get easier: reviewers check the code against the spec.
-If your team ships fast with AI but not always the right thing, talk to us. See also technical advisory and delivery teams.
+If your team ships fast with AI but not always the right thing, talk to us. See also technical advisory and delivery teams. If you want help to choose which AI work to build first, see AI consulting.
 Sources: GitHub Spec Kit README and GitHub blog (2 September 2025); OpenSpec README; kiro.dev; Birgitta Böckeler, "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl", martinfowler.com (15 October 2025).
 Anastas Manojlovski
 Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.

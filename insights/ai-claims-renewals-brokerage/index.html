@@ -36,7 +36,7 @@
       "url": "https://beyondzenith.com.au/insights/ai-claims-renewals-brokerage/",
       "mainEntityOfPage": "https://beyondzenith.com.au/insights/ai-claims-renewals-brokerage/",
       "datePublished": "2026-11-26",
-      "dateModified": "2026-11-26",
+      "dateModified": "2026-12-16",
       "inLanguage": "en-AU",
       "image": "https://beyondzenith.com.au/art/claude-readiness.jpg",
       "author": {
@@ -183,7 +183,7 @@
 <p><strong>Short answer.</strong> Start with the work that reads and sorts: claims emails, renewal preparation and certificates of currency. Let AI draft and sort, and let a person approve. A first working flow can be tested within two weeks on test data. Keep client data in your own cloud account in Australia, and never put it into a public chatbot.</p>
 <h2 id="the-question-behind-the-question">The question behind the question</h2>
 <p>Brokers ask two questions together. “Can AI take over claims triage, renewals and certificates?” And straight after: “Is our client data safe if we do?” Both are right. The value is in the volume of emails and documents. The risk is the same client data.</p>
-<p>So the question is not “should we use AI?” It is “which job do we give it first, and what must stay with a person?”</p>
+<p>So you must choose two things: which job AI does first, and which decisions stay with a person. If you are not sure which job to start with, our <a href="/services/ai-consulting/">AI consulting</a> work starts there: we choose one use case and test it on your own data.</p>
 <h2 id="three-places-to-start">Three places to start</h2>
 <h3>1. Claims emails and documents</h3>
 <p>AI reads each new claim email and its attachments. It finds the client and the policy, takes out the key facts (date, type of loss, amount), files the email to the right client, and drafts an acknowledgement. A person checks and sends.</p>
@@ -209,16 +209,16 @@
 <h2 id="five-rules-to-keep-client-data-safe">Five rules to keep client data safe</h2>
 <ol>
 <li><strong>No public chatbots.</strong> The OAIC recommends that organisations do not put personal information into publicly available AI tools. Use a business AI service that you control.</li>
-<li><strong>Your own cloud account, in Australia.</strong> For example, Claude on Amazon Bedrock with the Australian profile keeps requests in Sydney and Melbourne. Bedrock does not store your prompts or use them to train models. Some new models need data sharing with the model provider, so check that setting and turn it off.</li>
+<li><strong>Your own cloud account, in Australia.</strong> For example, Claude on Amazon Bedrock with the Australian profile keeps requests in Sydney and Melbourne. Bedrock does not store your prompts or use them to train models. Some new models need data sharing with the model provider, so check that setting and turn it off. Before real client data goes in, run our <a href="/insights/claude-for-business-before-go-live/">eight checks before a Claude prototype goes live</a>, because data location and retention settings differ for each model.</li>
 <li><strong>A person approves anything that leaves the brokerage.</strong> AI drafts and sorts. A person sends to clients and insurers.</li>
-<li><strong>Log every AI action.</strong> Record what the AI read, what it suggested and who approved it. Insurers, auditors and clients now ask for this.</li>
+<li><strong>Log every AI action.</strong> Record what the AI read, what it suggested and who approved it. Insurers, auditors and clients now ask for this. These logs are also part of a <a href="/insights/ai-governance-australia/">lean AI governance framework</a>, if your licence holder or your insurers ask how you control AI.</li>
 <li><strong>Update your privacy policy.</strong> From 10 December 2026, if a computer program makes or informs decisions that significantly affect people, your privacy policy must say so. Check with your adviser whether your AI flows are covered.</li>
 </ol>
 <h2 id="what-moves-the-price">What moves the price</h2>
 <ol>
 <li><strong>The number of inboxes and email types.</strong> One shared claims inbox is simpler than ten brokers’ personal inboxes.</li>
-<li><strong>Access to your broking system.</strong> AI needs client and policy data to match emails correctly.</li>
-<li><strong>The state of your records.</strong> Duplicate clients and missing policy numbers lower accuracy.</li>
+<li><strong>Access to your broking system.</strong> AI needs client and policy data to match emails correctly. Our <a href="/insights/australian-broking-systems-2026/">Australian broking systems data</a> shows which vendors publish an API.</li>
+<li><strong>The state of your records.</strong> Duplicate clients and missing policy numbers lower accuracy. Our <a href="/services/data-platforms/">data platforms</a> work matches and cleans client records before AI uses them.</li>
 <li><strong>How much a person must check.</strong> More checks at the start, fewer once accuracy is measured.</li>
 <li><strong>Security and audit needs.</strong> Logs, access control and data location add work, and they are what makes the system safe to use.</li>
 </ol>
