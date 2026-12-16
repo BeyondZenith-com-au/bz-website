@@ -19,7 +19,6 @@ Key facts:
 - [Claude readiness review](https://beyondzenith.com.au/services/claude-readiness-review/): a review of a Claude prototype for accuracy, security, cost and compliance, with a written fix plan.
 - [Delivery teams](https://beyondzenith.com.au/services/delivery-teams/): a dedicated team that builds and maintains your product, led by a senior lead in Australia.
 - [Data and integration platforms](https://beyondzenith.com.au/services/data-platforms/): connect the systems you already run, so your data is in one place that you own.
-- Brain map (fixed price, two weeks): a plan for a single source of truth that people, AI and dashboards can query. One job is chosen, its sources and keys are mapped, the time it takes today is measured, and you get a fixed quote for the build. See [Data and integration platforms](https://beyondzenith.com.au/services/data-platforms/).
 - [Technical advisory](https://beyondzenith.com.au/services/technical-advisory/): architecture, delivery planning and a second opinion before a large build. A fixed review, advice from 1 day per month, or a part-time virtual CTO.
 
 ## Industries

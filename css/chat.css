@@ -1,0 +1,67 @@
+/* Chat with Beyond Zenith AI: header button and floating button.
+   Both open the Beyond Zenith business agent in ChatGPT in a new tab. No embed, no API. */
+.chat-btn, .chat-fab {
+  --c-night: var(--night, #0b1520);
+  --c-deep: var(--deep, #0f1c29);
+  --c-ink: var(--ink, #eef2f6);
+  --c-soft: var(--soft, #a9b6c4);
+  --c-dim: var(--dim, #6f849a);
+  --c-star: var(--star, #f2b544);
+  font-family: inherit;
+  text-decoration: none;
+}
+.chat-btn svg, .chat-fab svg { flex: none; display: block; }
+.chat-btn svg .chat-dot, .chat-fab svg .chat-dot { fill: currentColor; transition: fill 200ms ease; }
+
+/* Header */
+.chat-btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  min-height: 48px; padding: 0 16px;
+  border: 1px solid var(--c-dim); color: var(--c-ink); background: transparent;
+  font-size: var(--step-small, 15px); font-weight: 500; line-height: 1;
+  transition: border-color 200ms ease, background-color 200ms ease, transform 140ms cubic-bezier(.2,.8,.2,1);
+}
+.chat-btn__text { display: flex; flex-direction: column; gap: 3px; }
+.chat-btn__sub { font-size: 11px; font-weight: 400; color: var(--c-soft); letter-spacing: 0.01em; }
+.bar__links a.chat-btn { display: inline-flex; color: var(--c-ink); padding: 0 16px; background: transparent; }
+.chat-btn:hover { border-color: var(--c-ink); background-color: var(--c-deep); transform: translateY(-1px); }
+.chat-btn:hover .chat-dot { fill: var(--c-star); }
+.chat-btn:active { transform: translateY(1px); }
+.chat-btn:focus-visible, .chat-fab:focus-visible { outline: 2px solid var(--c-star); outline-offset: 3px; }
+.chat-btn__short { display: none; }
+
+/* Floating, bottom right */
+.chat-fab {
+  position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 8;
+  display: inline-flex; align-items: center; gap: 12px;
+  min-height: 56px; padding: 0 20px 0 16px;
+  background: var(--c-deep); color: var(--c-ink);
+  border: 1px solid rgba(111, 132, 154, 0.45);
+  transition: border-color 200ms ease, transform 200ms cubic-bezier(.2,.8,.2,1), background-color 200ms ease;
+}
+.chat-fab__text { display: flex; flex-direction: column; gap: 3px; font-size: 15px; font-weight: 500; line-height: 1.1; }
+.chat-fab__sub { font-size: 11px; font-weight: 400; color: var(--c-soft); }
+.chat-fab:hover { border-color: var(--c-ink); background-color: #142536; transform: translateY(-2px); }
+.chat-fab:hover .chat-dot { fill: var(--c-star); }
+.chat-fab:active { transform: translateY(0); }
+.menu-open .chat-fab, body:has(.menu:not([hidden])) .chat-fab { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .chat-fab { animation: chat-fab-in 600ms cubic-bezier(.2,.8,.2,1) 1200ms both; }
+  @keyframes chat-fab-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chat-btn, .chat-fab, .chat-dot { transition: none; }
+  .chat-btn:hover, .chat-fab:hover { transform: none; }
+}
+
+/* Tablet: short header label. Phone: header button hidden, floating button shows the icon only. */
+@media (max-width: 1100px) {
+  .chat-btn__text { display: none; }
+  .chat-btn__short { display: inline; }
+}
+@media (max-width: 600px) {
+  .bar__links a.chat-btn { display: none; }
+  .chat-fab { padding: 0; width: 56px; justify-content: center; }
+  .chat-fab__text { display: none; }
+}
