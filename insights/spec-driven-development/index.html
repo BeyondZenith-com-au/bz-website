@@ -115,7 +115,7 @@
     <div class="grid">
       <p class="crumbs"><a href="/">Home</a> / <a href="/insights/">Insights</a> / <span aria-current="page">Spec-driven development</span></p>
       <h1>Spec-driven development: write the spec before the AI writes the code</h1>
-      <p class="lede">AI writes code fast. So the expensive mistake isn't slow code any more. It's fast code for the wrong thing.</p>
+      <p class="lede">AI writes code fast, so the expensive mistake now is fast code for the wrong thing.</p>
       <p class="byline">By <a href="#author">Anastas Manojlovski</a> · <time datetime="2026-11-20">20 November 2026</time> · Updated <time datetime="2026-11-26">26 November 2026</time></p>
     </div>
     <figure class="s-band"><picture><source type="image/webp" srcset="/art/spec-driven-development-1260.webp 1260w, /art/spec-driven-development.webp 2048w" sizes="(max-width: 760px) 180vw, 100vw"><img src="/art/spec-driven-development.jpg" srcset="/art/spec-driven-development-1260.jpg 1260w, /art/spec-driven-development.jpg 2048w" sizes="(max-width: 760px) 180vw, 100vw" width="2048" height="878" alt="A lamp at the top of a sloped wall at dusk" fetchpriority="high" style="object-position: 6% 50%"></picture></figure>
@@ -134,7 +134,7 @@
       </ol>
     </nav>
   <article class="prose prose--banded">
-<p>More and more developers are moving to spec-driven development to fix that. I talked about it at the <a href="/insights/shipping-with-ai/">Shipping with AI meetup</a> at Nintex. This is the longer version.</p>
+<p>Spec-driven development is one way to fix that. I talked about it at the <a href="/insights/shipping-with-ai/">Shipping with AI meetup</a> at Nintex. This is the longer version.</p>
 <h2 id="what-is-spec-driven-development">What is spec-driven development?</h2>
 <p>GitHub puts it simply: "Instead of coding first and writing docs later, in spec-driven development, you start with a (you guessed it) spec."</p>
 <p>The spec says what the feature must do, who it is for, and how you will know it works. A person reviews it before any code exists. Then an AI coding agent, such as Claude Code, plans the work and writes the code against the spec. GitHub calls the spec "a contract for how your code should behave".</p>
@@ -163,9 +163,9 @@
 <h2 id="our-three-rules">Our three rules</h2>
 <p><strong>Put the business outcome in the spec.</strong> "Add a claims triage screen" is a task. "Reply to every new claim within four hours, measured from the claim log" is an outcome. (This is an illustration.) The AI builds towards what the spec says, so put the outcome there.</p>
 <p><strong>Keep each spec small.</strong> One change, one spec. A spec that takes an hour to review will not get reviewed.</p>
-<p><strong>Turn acceptance criteria into tests.</strong> Write criteria that a test can check, for example "given …, when …, then …". Then a test checks the agent's work. Don't let the AI mark its own homework.</p>
+<p><strong>Turn acceptance criteria into tests.</strong> Write criteria that a test can check, for example "given …, when …, then …". Then a test checks the agent's work, and the AI does not mark its own homework. Our <a href="/services/claude-readiness-review/">Claude readiness review</a> uses the same idea to check an AI prototype before go-live.</p>
 <h2 id="specs-and-client-data">Specs and client data</h2>
-<p>Clients now ask how a supplier keeps their data safe while AI writes the code. Our answer starts with the spec. We build the first prototype on test data, so stakeholders can comment early and nothing real is at risk. The spec also says how the real system gets access to personal information: who can see it, where it is stored, and how each access is logged. We build that access process before any real client data goes in.</p>
+<p>Clients now ask how a supplier keeps their data safe while AI writes the code. Our answer starts with the spec. We build the first prototype on test data, so stakeholders can comment early and nothing real is at risk. The spec also says how the real system gets access to personal information: who can see it, where it is stored, and how each access is logged. We build that access process before any real client data goes in. Our <a href="/services/data-platforms/">data platforms</a> work builds it in your own AWS account.</p>
 <h2 id="what-are-the-advantages">What are the advantages?</h2>
 <ul>
 <li>People agree on what to build before the code exists, when changes are cheap.</li>
@@ -173,7 +173,7 @@
 <li>The spec stays as a record of why the code does what it does.</li>
 <li>Reviews get easier: reviewers check the code against the spec.</li>
 </ul>
-<p>If your team ships fast with AI but not always the right thing, <a href="/#contact">talk to us</a>. See also <a href="/services/technical-advisory/">technical advisory</a> and <a href="/services/delivery-teams/">delivery teams</a>.</p>
+<p>If your team ships fast with AI but not always the right thing, <a href="/#contact">talk to us</a>. See also <a href="/services/technical-advisory/">technical advisory</a> and <a href="/services/delivery-teams/">delivery teams</a>. If you want help to choose which AI work to build first, see <a href="/services/ai-consulting/">AI consulting</a>.</p>
 <p class="prose__sources"><strong>Sources:</strong> GitHub Spec Kit README and GitHub blog (2 September 2025); OpenSpec README; kiro.dev; Birgitta Böckeler, "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl", martinfowler.com (15 October 2025).</p>
     <div id="author"><aside class="author" aria-label="About the author">
       <img src="/anastas-192.jpg" alt="Anastas Manojlovski" width="96" height="120" loading="lazy" decoding="async">

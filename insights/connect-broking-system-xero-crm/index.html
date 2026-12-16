@@ -180,10 +180,10 @@
       </ol>
     </nav>
   <article class="prose prose--banded">
-<p><strong>Short answer.</strong> Keep your broking system as the source of truth for clients, policies and trust money. Send Xero one summary journal each day, and give your CRM a read copy of each client. A first version usually takes four to six weeks. The hard part is not Xero. It is how you get data out of your broking system.</p>
+<p><strong>Short answer.</strong> Keep your broking system as the source of truth for clients, policies and trust money. Send Xero one summary journal each day, and give your CRM a read copy of each client. A first version usually takes four to six weeks. Most of the work is in getting data out of your broking system. The Xero side is simpler.</p>
 <h2 id="the-question-behind-the-question">The question behind the question</h2>
 <p>Brokers describe it in the same words: a “spaghetti mess”. The broking system, the CRM, Xero, Outlook and the phone system each hold part of the client. Month-end journals go into Xero by hand. Collections and cash-flow forecasts are not automatic. Certificates of currency and endorsements wait for a person to copy data from one screen to another.</p>
-<p>So the question is not “can these systems talk?” Most can. The question is “what should each system own, and which connection is safe enough for client money?”</p>
+<p>Most of these systems can share data. So you must decide what each system owns, and which connection is safe enough for client money.</p>
 <h2 id="what-stays-where">What stays where</h2>
 <p>Decide this first. Most integration problems come from two systems that both think they own the same data.</p>
 <table>
@@ -247,20 +247,20 @@
 <p>A small integration service, in your own cloud account, reads from the broking system’s API and writes to Xero and the CRM.</p>
 <ul>
 <li><strong>Cost:</strong> see the table in <a href="/insights/broker-system-cost-australia/">what a broker system costs</a>. A first version is usually in the $20k–45k range.</li>
-<li><strong>Good for:</strong> daily journals, client sync, collections and cash-flow reports, and anything you want to automate later with AI.</li>
+<li><strong>Good for:</strong> daily journals, client sync, collections and cash-flow reports, and anything you want to automate later with AI, for example <a href="/insights/ai-claims-renewals-brokerage/">claims emails and renewal preparation</a>.</li>
 <li><strong>Watch for:</strong> API access. Ask your broking system vendor early what they allow, and what security checks they need.</li>
 </ul>
 <h2 id="what-moves-the-effort">What moves the effort</h2>
 <ol>
 <li><strong>Access to the broking system.</strong> This differs a lot between systems. JAVLN publishes its API documentation on a public developer portal. Steadfast offers an INSIGHT API, and its new full API will be available through a new API marketplace. WinBEAT interfaces with most industry providers. Ask your vendor what applies to you.</li>
-<li><strong>Platform changes.</strong> INSIGHT is becoming Steadfast Apps. Steadfast says some existing API integrations may need to be reviewed and updated, and it recommends waiting for its new API before you change an integration. Design the integration so that the connection to the broking system is one small part you can change.</li>
+<li><strong>Platform changes.</strong> INSIGHT is becoming Steadfast Apps. Steadfast says some existing API integrations may need to be reviewed and updated, and it recommends waiting for its new API before you change an integration. Design the integration so that the connection to the broking system is one small part you can change. Our <a href="/insights/australian-broking-systems-2026/">broking systems data page</a> tracks what each vendor says about API access.</li>
 <li><strong>Xero’s limits.</strong> Xero allows 60 API calls a minute and 5,000 a day for each organisation. Send summaries, not every transaction.</li>
 <li><strong>The state of your data.</strong> Duplicate clients and different spellings across systems must be matched first.</li>
 <li><strong>Who signs off.</strong> Every journal that reaches Xero needs an owner who checks it, at least for the first months.</li>
 </ol>
 <h2 id="how-to-get-to-a-fixed-answer">How to get to a fixed answer</h2>
 <ol>
-<li><strong>Discovery session.</strong> We map your systems, your data flows and who owns what. We check API access with your vendor. You get a short plan and a fixed estimate.</li>
+<li><strong>Discovery session.</strong> We map your systems, your data flows and who owns what. We check API access with your vendor. You get a short plan and a fixed estimate. See <a href="/services/technical-advisory/">technical advisory</a> for what the session covers.</li>
 <li><strong>Clickable prototype or one working flow.</strong> Within two weeks, for example the daily journal into a test Xero organisation. If you go ahead, the cost is credited against the build.</li>
 <li><strong>First version.</strong> The agreed flows, with logs, alerts and a check before anything posts to Xero. We show it in a demo before each invoice.</li>
 </ol>
@@ -275,7 +275,7 @@
 <p>Usually not. The CRM gets a read copy of each client from the broking system, so your team sees the same details everywhere.</p>
 <h3>Is Zapier or Make enough?</h3>
 <p>For simple, low-risk flows, yes. For money and client data, use a connection that checks each step, logs it, and alerts a person when something fails.</p>
-<p>Want to see what your systems can share? <a href="/#contact">Talk to us</a>. See also <a href="/insights/broker-system-cost-australia/">what a broker system costs</a> and <a href="/services/data-platforms/">data and integration platforms</a>.</p>
+<p>Want to see what your systems can share? <a href="/#contact">Talk to us</a>. See also <a href="/insights/broker-system-cost-australia/">what a broker system costs</a> and <a href="/services/data-platforms/">data and integration platforms</a>. If you want a team to run the connections after go-live, see <a href="/services/delivery-teams/">delivery teams</a>.</p>
 <p class="prose__sources"><strong>Sources:</strong> <a href="https://insightsteadfasttechnologiesfreshdesk.freshdesk.com/support/solutions/articles/51000491353-steadfast-apps-faqs" rel="noopener">Steadfast Technologies, “Steadfast Apps FAQs”</a>; <a href="https://www.ebix.com.au/winbeat/" rel="noopener">Ebix Australia, WinBEAT</a>; <a href="https://developer.javln.com/" rel="noopener">JAVLN Developer Portal</a>; <a href="https://javln.com/platform/financial-management" rel="noopener">JAVLN, “Trust accounting and financial management for insurance brokers”</a>; <a href="https://developer.xero.com/faq/limits" rel="noopener">Xero Developer, “Limits”</a>; Corporations Act 2001, Part 7.8 (general reference).</p>
     <div id="author"><aside class="author" aria-label="About the author">
       <img src="/anastas-192.jpg" alt="Anastas Manojlovski" width="96" height="120" loading="lazy" decoding="async">

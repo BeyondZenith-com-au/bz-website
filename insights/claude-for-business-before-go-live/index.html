@@ -115,7 +115,7 @@
     <div class="grid">
       <p class="crumbs"><a href="/">Home</a> / <a href="/insights/">Insights</a> / <span aria-current="page">Claude for business</span></p>
       <h1>Claude for business: what to check before your prototype goes live</h1>
-      <p class="lede">A Claude prototype can work in a week. That is the easy part. The hard part is the day after, when staff or customers start to depend on it.</p>
+      <p class="lede">A Claude prototype can work in a week. The risk starts when staff or customers depend on it. These are the eight checks we run before it goes live.</p>
       <p class="byline">By <a href="#author">Anastas Manojlovski</a> · <time datetime="2026-11-20">20 November 2026</time></p>
     </div>
     <figure class="s-band"><picture><source type="image/webp" srcset="/art/claude-before-go-live-1260.webp 1260w, /art/claude-before-go-live.webp 1696w" sizes="(max-width: 760px) 180vw, 100vw"><img src="/art/claude-before-go-live.jpg" srcset="/art/claude-before-go-live-1260.jpg 1260w, /art/claude-before-go-live.jpg 1696w" sizes="(max-width: 760px) 180vw, 100vw" width="1696" height="727" alt="Two buildings at dusk with one light between them" fetchpriority="high"></picture></figure>
@@ -137,7 +137,7 @@
       </ol>
     </nav>
   <article class="prose prose--banded">
-<p>Here is what we check before a Claude project goes live. Almost none of it is about the prompt.</p>
+<p>Here is what we check before a Claude project goes live. Most of the checks are about data, security, cost and support, and few are about the prompt.</p>
 <h2 id="use-the-right-plan-or-platform">1. Use the right plan or platform</h2>
 <p>Is there a business account for Claude? Yes. There are two ways to use Claude at work, and they suit different jobs.</p>
 <ul>
@@ -146,9 +146,9 @@
 </ul>
 <p>A prototype often starts on a personal account. Move it to a business plan or your own cloud account before real data goes in.</p>
 <h2 id="why-we-recommend-amazon-bedrock">2. Why we recommend Amazon Bedrock</h2>
-<p>We are an AWS-first company. For most businesses that build Claude into their own systems, we recommend Amazon Bedrock. Here is why.</p>
+<p>We are an AWS-first company. For most businesses that build Claude into their own systems, we recommend Amazon Bedrock, for these reasons.</p>
 <ul>
-<li><strong>It runs in your own AWS account.</strong> Your AI sits next to your data and your systems, under the same account structure, billing and controls that your team already manages.</li>
+<li><strong>It runs in your own AWS account.</strong> Your AI sits next to your data and your systems, under the same account structure, billing and controls that your team already manages. Our <a href="/services/data-platforms/">data platforms</a> work sets up that account, with access and logging, as code.</li>
 <li><strong>You use the security controls that you already know.</strong> Access is controlled with AWS IAM, so you decide exactly who and what can call each model. AWS CloudTrail records the calls, so you have an audit trail.</li>
 <li><strong>Your prompts stay away from the model provider.</strong> AWS says Bedrock "does not share your content with model providers". Anthropic does not see your prompts or outputs.</li>
 <li><strong>You can keep requests in Australia</strong> with the Australian routing option (see the next section).</li>
@@ -168,7 +168,7 @@
 <p>Also check the data retention settings. Some of the newest Claude models on Bedrock need a mode where AWS can keep prompts and outputs "for up to 30 days" for human review. Check this for the model you choose.</p>
 <h2 id="measure-accuracy-on-your-own-data">4. Measure accuracy on your own data</h2>
 <p>A demo shows that Claude can get the answer right. Production needs to know how often it does.</p>
-<p>Collect real examples from your business, with the answers a person would accept. Run them before go-live, and again every time the prompt, the data or the model changes. Write down the result. "It looked good in testing" is not a number.</p>
+<p>Collect real examples from your business, with the answers a person would accept. Run them before go-live, and again every time the prompt, the data or the model changes. Write down the result as a number. For a brokerage example, read how we <a href="/insights/ai-claims-renewals-brokerage/">test AI on claims emails</a> before go-live.</p>
 <h2 id="security-more-than-a-password">5. Security: more than a password</h2>
 <p>AI adds new ways for things to go wrong. Before go-live, check that:</p>
 <ul>
@@ -198,10 +198,10 @@
 <li><strong>a process for model upgrades:</strong> test the new model on your examples before you switch</li>
 <li><strong>a plan for incidents:</strong> how you turn the feature off, tell users and fix it.</li>
 </ul>
-<p><em>How we help:</em> we can run and support your AI features after go-live, or set up the monitoring and processes for your own team.</p>
+<p><em>How we help:</em> we can run and support your AI features after go-live, or set up the monitoring and processes for your own team. Our <a href="/services/delivery-teams/">delivery teams</a> do this for a capped monthly budget.</p>
 <h2 id="get-a-second-opinion-before-go">Get a second opinion before go-live</h2>
 <p>Our <a href="/services/claude-readiness-review/">Claude readiness review</a> checks your prototype for accuracy, security, cost and compliance in two weeks, and gives you a written fix plan.</p>
-<p>Not sure which platform, or where to start? <a href="/#contact">Talk to us</a>. We'll give you a straight answer, even if the answer is "not yet".</p>
+<p>Not sure which platform, or where to start? Our <a href="/services/ai-consulting/">AI consulting</a> helps you choose the first use case and test it on your own data. <a href="/#contact">Talk to us</a>. We'll give you a straight answer, even if the answer is "not yet".</p>
 <p class="prose__sources"><strong>Sources:</strong> Anthropic pricing (claude.com/pricing); AWS Bedrock User Guide: cross-Region inference, geographic cross-Region inference, data protection and data retention; Anthropic newsroom.</p>
     <div id="author"><aside class="author" aria-label="About the author">
       <img src="/anastas-192.jpg" alt="Anastas Manojlovski" width="96" height="120" loading="lazy" decoding="async">
