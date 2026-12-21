@@ -16,10 +16,12 @@ Key facts:
 ## Services
 
 - [AI consulting in Melbourne](https://beyondzenith.com.au/services/ai-consulting/): choose the first AI use case worth building, check a prototype before go-live, and get your data ready.
+- [AI automation](https://beyondzenith.com.au/services/ai-automation/): AI and business process automation for document reading, data entry, routing and drafting, with a person on the decisions that need one.
+- [Custom software development](https://beyondzenith.com.au/services/custom-software/): internal systems, web platforms, integrations and AI features, with a costed plan first and code the client owns.
 - [Claude readiness review](https://beyondzenith.com.au/services/claude-readiness-review/): a review of a Claude prototype for accuracy, security, cost and compliance, with a written fix plan.
 - [Delivery teams](https://beyondzenith.com.au/services/delivery-teams/): a dedicated team that builds and maintains your product, led by a senior lead in Australia.
-- [Data and integration platforms](https://beyondzenith.com.au/services/data-platforms/): connect the systems you already run, so your data is in one place that you own.
-- [Technical advisory](https://beyondzenith.com.au/services/technical-advisory/): architecture, delivery planning and a second opinion before a large build. A fixed review, advice from 1 day per month, or a part-time virtual CTO.
+- [Data and integration platforms](https://beyondzenith.com.au/services/data-platforms/): connect the systems you already run, so your data is in one place that you own, usually a data lake on AWS.
+- [Technical advisory](https://beyondzenith.com.au/services/technical-advisory/): architecture, delivery planning and a second opinion before a large build. A fixed review, a fractional CTO from 1 day per month, or a part-time virtual CTO.
 
 ## Industries
 

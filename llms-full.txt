@@ -110,12 +110,122 @@ We can change this policy. When we do, we publish the new version on this page a
 
 ---
 
+URL: https://beyondzenith.com.au/services/ai-automation/
+Title: AI automation agency in Melbourne · Beyond Zenith
+
+Home / Services / AI automation
+# AI and business process automation for Australian businesses
+We find the process that costs your team the most time, automate the steps that software can do safely, and keep a person on the decisions that need one. Based in Melbourne.
+Start a conversationEmail hello@beyondzenith.com.au
+## What we automate
+### Reading documents
+Forms, invoices, policies and reports arrive as PDFs and emails. AI reads them, pulls out the fields you need and marks the ones it is unsure about for a person to check.
+### Copying between systems
+When people type the same record into two systems, we connect the systems so that the data moves by itself. About data and integration platforms
+### Sorting and routing requests
+Incoming emails and requests go to the right person with the details already filled in.
+### Drafting replies and reports
+AI writes the first draft from your own records. Your team checks it and sends it.
+## When to use AI, and when to use rules
+Some steps need AI. Many only need a rule.
+If a step has the same input and the same answer every time, ordinary software is cheaper to run and easier to check. AI is useful when the input varies, such as a scanned form or an email in the customer’s own words. Most processes need both, and we tell you which step uses which. An example from insurance claims and renewals
+## How it works
+### Discover
+We watch how the process runs today, count the time each step takes, and choose the first one to automate.
+### Plan
+You get a costed plan with monthly milestones. It says which steps change and which stay with your team.
+### Build and test
+We build the automation in your environment and run it on records from your own business. You see how often it is correct before anyone relies on it.
+### Run
+We monitor it after go-live, fix problems and extend it to the next step.
+## How you stay in control
+### A person approves what matters
+You decide which actions run alone and which wait for approval. Payments and replies to customers are common ones to hold back.
+### A record of every action
+You can see what the automation did and which data it used. A practical guide to AI governance
+### Your data in Australia
+When data must stay in Australia, we use Claude on Amazon Bedrock in your own AWS account, with requests sent only between AWS regions in Australia.
+### Code you own
+When the invoices are paid, the code and documents are yours. You can run the automation without us.
+## When automation is a good fit
+Your team repeats the same steps every day, and more work means more people.
+It works best when the process already has an owner and the records are in systems we can reach. If your data is spread across spreadsheets, start by putting it in one place. How to build a single source of truth
+## Questions to ask an AI automation agency
+### Who owns the workflows?
+Ask if they run in your account or the agency’s, and what you keep if you stop paying.
+### How is accuracy measured?
+Ask for a result on your own records. A demo on sample data tells you little about your documents.
+### What happens when it is wrong?
+Ask who gets the alert, who fixes the record and how the same error is prevented.
+### Who supports it after launch?
+Your forms, systems and AI models all change, so someone has to keep the automation working.
+## Other services
+- AI consultingChoose the first AI use case and take it to production.
+- Custom software developmentSoftware built for the way your business works.
+## Tell us which process takes too long.
+A few lines are enough. We’ll come back with questions, or a time to talk.
+Book a 30-minute callhello@beyondzenith.com.au
+
+---
+
+URL: https://beyondzenith.com.au/services/custom-software/
+Title: Custom software development in Australia · Beyond Zenith
+
+Home / Services / Custom software development
+# Custom software development for Australian businesses
+We design, build and support software for the work that off-the-shelf products do not fit. You approve a costed plan first, see working software every month, and own the code. Based in Melbourne.
+Start a conversationEmail hello@beyondzenith.com.au
+## What we build
+### Internal systems
+Tools for quotes, jobs, cases and approvals that replace the spreadsheets your team has outgrown.
+### Web platforms and portals
+Places where your customers, partners or suppliers log in and do the work themselves.
+### Integrations
+Connections between the systems you keep, so that new software does not become one more island. About data and integration platforms
+### AI features
+Document reading, search and drafting inside your own product, tested on your data. About AI consulting
+## Build, buy or connect
+Custom software is not always the right answer, and we will tell you when it is not.
+Buy a product when it covers most of what you need and you can live with its way of working. Connect your systems when each one does its job but the data does not move between them. Build when the process is what makes your business different, or when no product fits it. A worked example with costs, for insurance brokers
+## How a project runs
+### Discover
+Workshops to map your systems, your users and the problem that is worth solving first.
+### Plan
+The architecture and a costed plan with monthly milestones, in writing. The plan is yours, whoever builds it.
+### Build
+Working software every month. We show it in a demo before we send the invoice, and you can change priorities between months.
+### Run
+A warranty period of 30 or 90 days, depending on the project, then support if you want it.
+## What you can count on
+### A written spec before the code
+We agree what the software must do before we build it, so that fast code does not solve the wrong problem. How spec-driven development works
+### Code and data you own
+When the invoices are paid, you own the code, the documents and the rest of the work.
+### Your cloud, your tools
+We prefer to work in your cloud account and code repository. AWS is our first choice, and we also work with Microsoft Azure and Google Cloud.
+### A clear price model
+Fixed price, a monthly retainer, or a mix. See how we charge
+## A software development company in Melbourne
+Our core team is in Melbourne. A senior lead runs your project from the first workshop to the last release.
+Our engineers are in Australia and offshore, and they work Australian business hours. Most teams have between 3 and 10 people, chosen for the project. If you already have a product and need people to keep improving it, see our delivery teams.
+## Industries we know
+We work mostly in regulated industries, where security and reliability matter.
+They include insurance, financial services, freight and logistics, government and health. We build to the standards that you must meet, such as ISO 27001 and SOC 2.
+## Other services
+- Technical advisoryA costed plan and a second opinion before you build.
+- AI automationTake the manual steps out of a process.
+## Tell us what you need to build.
+A few lines are enough. We’ll come back with questions, or a time to talk.
+Book a 30-minute callhello@beyondzenith.com.au
+
+---
+
 URL: https://beyondzenith.com.au/services/delivery-teams/
-Title: Software delivery teams in Australia · Beyond Zenith
+Title: Dedicated software development teams, Australia · Beyond Zenith
 
 Home / Services / Delivery teams
-# Software delivery teams for Australian businesses
-A dedicated team that builds and maintains your product. A senior lead in Australia runs it, and you can make it larger or smaller as the work changes. You see working software before each invoice. Based in Melbourne.
+# Software development teams for Australian businesses
+A dedicated development team that builds and maintains your product. A senior lead in Australia runs it, and you can make it larger or smaller as the work changes. You see working software before each invoice. Based in Melbourne.
 Start a conversationEmail hello@beyondzenith.com.au
 ## What you get
 ### One senior lead
@@ -155,17 +265,17 @@ Book a 30-minute callhello@beyondzenith.com.au
 ---
 
 URL: https://beyondzenith.com.au/services/data-platforms/
-Title: Data and integration platforms on AWS · Beyond Zenith
+Title: Data platforms and data lakes on AWS · Beyond Zenith
 
 Home / Services / Data and integration platforms
-# Data and integration platforms for Australian businesses
+# Data platforms and data lakes on AWS for Australian businesses
 We connect the systems you already run, so your data is in one place that you own and can use. The platform is built on AWS, as code, and is ready for AI from day one. Based in Melbourne.
 Start a conversationEmail hello@beyondzenith.com.au
 ## What you get
 ### Your systems connected
 We connect the systems that your business already uses, so data moves between them and people stop copying it by hand.
 ### One view across every system
-Your data is in one place, so your reports and decisions use the same numbers.
+Your data is in one place, usually a data lake in your own AWS account, so your reports and decisions use the same numbers.
 ### Built on AWS, as code
 The platform runs on AWS, and every part of it is defined as code. You can see it, review it and build it again.
 ### Yours to keep
@@ -185,7 +295,7 @@ Working software every month, shown in a demo before we send the invoice.
 Support, monitoring and improvements after go-live. The code and data stay yours.
 ## When a data platform is a good fit
 Your data is in many systems, and nobody can see all of it in one place.
-Typical signs: people export spreadsheets to combine data by hand, different reports give different numbers, or you want to use AI but your data is not ready for it.
+Typical signs: people export spreadsheets to combine data by hand, different reports give different numbers, or you want to use AI but your data is not ready for it. How to build a single source of truth
 ## Why Beyond Zenith
 Since 2021, our teams have delivered cloud, data and AI platforms for Australian businesses, in insurance, financial services, and freight and logistics.
 Our founder, Anastas Manojlovski, has run partner programmes with AWS, Anthropic and OpenAI, and led solution architecture across Australia and New Zealand for nine years at Whispir.
@@ -199,17 +309,19 @@ Book a 30-minute callhello@beyondzenith.com.au
 ---
 
 URL: https://beyondzenith.com.au/services/technical-advisory/
-Title: Technical advisory and software architecture · Beyond Zenith
+Title: Fractional CTO and technical advisory · Beyond Zenith
 
 Home / Services / Technical advisory
-# Technical advisory before you commit to a large build
-Architecture, delivery planning and an honest second opinion. Discovery has a fixed price, you keep the written plan, and if we then build it, we credit the fee. Based in Melbourne.
+# Fractional CTO and technical advisory for Australian businesses
+A part-time CTO, or an honest second opinion before you commit to a large build. Discovery has a fixed price, you keep the written plan, and if we then build it, we credit the fee. Based in Melbourne.
 Start a conversationEmail hello@beyondzenith.com.au
 ## What you get
 ### Fixed-price discovery
 You know the cost of the discovery before it starts.
 ### A written plan you keep
 You get the architecture and a costed plan with monthly milestones in writing. The plan is yours, whoever builds it.
+### A fractional CTO
+Regular advice from one day a month, or a part-time virtual CTO who works with your team on architecture, suppliers and priorities.
 ### An honest second opinion
 We tell you what we think of a plan, an architecture or a build that is already in progress, including the parts that you may not want to hear.
 ### Fee credited if we build it
@@ -659,7 +771,7 @@ Book a 30-minute callhello@beyondzenith.com.au
 ---
 
 URL: https://beyondzenith.com.au/services/ai-consulting/
-Title: AI consulting in Melbourne · Beyond Zenith
+Title: AI consulting in Melbourne and across Australia · Beyond Zenith
 
 Home / Services / AI consulting
 # AI consulting in Melbourne that gets to production
@@ -672,6 +784,8 @@ A fixed-price discovery finds the first use case that is worth building, and giv
 In two weeks, a readiness review measures accuracy, security, cost and compliance, and gives you a fix plan. About the Claude readiness review
 ### Our data isn’t ready
 We connect your systems, so that your data is in one place that AI tools can use. About data platforms
+### Manual work takes too long
+We automate the steps that software can do safely, and keep a person on the decisions that need one. About AI automation
 ### We need people to build it
 A dedicated team builds the AI feature into your product and supports it after go-live. About delivery teams
 ## How we work with AI
@@ -684,7 +798,7 @@ When your data must stay in your own AWS account, we use Claude on Amazon Bedroc
 ## Our work
 For an Australian insurance broker, we are building one source of truth for client data.
 It joins client records across the broker’s systems, and it is the base for the broker’s AI work. More about our insurance work
-## AI consulting in Melbourne
+## AI consultants in Melbourne, working across Australia
 We are based in Melbourne. We meet you in person for the discovery session and the main reviews. We also work with teams across Australia, with developers working Australian business hours.
 ## Why Beyond Zenith
 Our founder, Anastas Manojlovski, has run partner programmes with AWS, Anthropic and OpenAI.
