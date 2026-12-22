@@ -110,12 +110,143 @@ We can change this policy. When we do, we publish the new version on this page a
 
 ---
 
+URL: https://beyondzenith.com.au/services/ai-automation/
+Title: AI automation agency in Melbourne · Beyond Zenith
+
+Home / Services / AI automation
+# AI and business process automation for Australian businesses
+We find the process that costs your team the most time, automate the steps that software can do safely, and keep a person on the decisions that need one. Based in Melbourne.
+Start a conversationEmail hello@beyondzenith.com.au
+## What we automate
+### Document and invoice processing
+Supplier invoices for accounts payable, forms, policies and reports arrive as PDFs and emails. AI reads them, pulls out the fields you need and marks the ones it is unsure about for a person to check.
+### Copying between systems
+When people type the same record into two systems, we connect the systems so that the data moves by itself. How we connect systems
+### Workflow automation
+Incoming emails and requests go to the right person with the details already filled in, and each approval starts the next step.
+### Drafting replies and reports
+AI writes the first draft from your own records. Your team checks it and sends it.
+## An example: proposals from four systems
+A financial services client needed 2 to 3 days to find and read the files for each proposal. Now the proposal starts from one query.
+The facts were in a CRM, a file store and two industry platforms. We built an extractor for each document type, which turns the file into checked fields, and matched the records across the four systems. It runs in the client’s own cloud account, in an Australian region. Read how it was built
+## When to use AI, and when to use rules
+If a step has the same input and the same answer every time, ordinary software is cheaper to run and easier to check.
+AI is useful when the input varies, such as a scanned form or an email in the customer’s own words. Most processes need both, and we tell you which step uses which. An example from insurance claims and renewals
+## How it works
+### Discover
+We watch how the process runs today, count the time each step takes, and choose the first one to automate.
+### Plan
+You get a costed plan with monthly milestones. It says which steps change and which stay with your team.
+### Build and test
+We build the automation in your environment and run it on records from your own business. You see how often it is correct before anyone relies on it.
+### Run
+We monitor it after go-live, fix problems and extend it to the next step.
+## How you stay in control
+### A person approves what matters
+You decide which actions run alone and which wait for approval. Payments and replies to customers are common ones to hold back.
+### A record of every action
+You can see what the automation did and which data it used. A practical guide to AI governance
+### Your data in Australia
+When data must stay in Australia, we use Claude on Amazon Bedrock in your own AWS account, with requests sent only between AWS regions in Australia.
+### Code you own
+When the invoices are paid, the code and documents are yours. You can run the automation without us.
+## What decides the cost of AI automation
+### Where the work arrives
+One shared inbox is simpler to automate than ten personal ones.
+### Access to your systems
+A system with a good API costs less to connect than one that only gives exports.
+### The state of your records
+Duplicate customers and missing fields lower the accuracy, so they are fixed first. How we match and clean records
+### How much a person checks
+Expect more checks at the start, and fewer once you have measured the accuracy.
+## When automation is a good fit
+Your team repeats the same steps every day, and more work means more people.
+It works best when the process already has an owner and the records are in systems we can reach. If your data is spread across spreadsheets, start by putting it in one place. How to build a single source of truth
+## Questions to ask an AI automation agency
+### Who owns the workflows?
+Ask if they run in your account or the agency’s, and what you keep if you stop paying.
+### How is accuracy measured?
+Ask for a result on your own records. A demo on sample data tells you little about your documents.
+### What happens when it is wrong?
+Ask who gets the alert, who fixes the record and how the same error is prevented.
+### Who supports it after launch?
+Your forms, systems and AI models all change, so someone has to keep the automation working.
+## Other services
+- AI consultingChoose the first AI use case and take it to production.
+- Custom software developmentSoftware built for the way your business works.
+## Tell us which process takes too long.
+A few lines are enough. We’ll come back with questions, or a time to talk.
+Book a 30-minute callhello@beyondzenith.com.au
+
+---
+
+URL: https://beyondzenith.com.au/services/custom-software/
+Title: Custom software development in Australia · Beyond Zenith
+
+Home / Services / Custom software development
+# Custom software development for Australian businesses
+We design, build and support software for the work that off-the-shelf products do not fit. You approve a costed plan first, see working software every month, and own the code. Based in Melbourne.
+Start a conversationEmail hello@beyondzenith.com.au
+## What we build
+### Internal systems
+Tools for quotes, jobs, cases and approvals that replace the spreadsheets your team has outgrown.
+### Web platforms and portals
+Places where your customers, partners or suppliers log in and do the work themselves.
+### Integrations
+Connections between the systems you keep, so that new software does not become one more island. About data and integration platforms
+### AI features
+Document reading, search and drafting inside your own product, tested on your data. About AI consulting
+## Build, buy or connect
+Buy a product when it covers most of what you need and you can live with its way of working.
+Connect your systems when each one does its job but the data does not move between them. Build bespoke software when the process is what makes your business different, or when no product fits it. A worked example with costs, for insurance brokers
+## How a project runs
+### Discover
+Workshops to map your systems, your users and the problem that is worth solving first.
+### Plan
+The architecture and a costed plan with monthly milestones, in writing. The plan is yours, whoever builds it.
+### Build
+Working software every month. We show it in a demo before we send the invoice, and you can change priorities between months.
+### Run
+A warranty period of 30 or 90 days, depending on the project, then support if you want it.
+## What decides the cost of custom software
+### How clear the requirements are
+This is the biggest driver. Unclear requirements make every estimate wide. What a fixed-price discovery covers
+### The number of systems to connect
+Each extra system, such as a CRM, accounting or email, adds work.
+### The state of your data
+Duplicate records and missing fields must be fixed before the new system can use them.
+### Security and compliance
+Audit logs, access control and rules about where data is stored all add work.
+## What you can count on
+### A written spec before the code
+We agree what the software must do before we build it, so that fast code does not solve the wrong problem. How spec-driven development works
+### Code and data you own
+When the invoices are paid, you own the code, the documents and the rest of the work.
+### Your cloud, your tools
+We prefer to work in your cloud account and code repository. AWS is our first choice, and we also work with Microsoft Azure and Google Cloud.
+### A clear price model
+Fixed price, a monthly retainer, or a mix. See how we charge
+## A software development company in Melbourne
+Our core team is in Melbourne. A senior lead runs your project from the first workshop to the last release.
+Our engineers are in Australia and offshore, and they work Australian business hours. Most teams have between 3 and 10 people, chosen for the project. If you already have a product and need people to keep improving it, see our delivery teams.
+## Industries we know
+We work mostly in regulated industries, where security and reliability matter.
+They include insurance, financial services, freight and logistics, government and health. We build to the standards that you must meet, such as ISO 27001 and SOC 2.
+## Other services
+- Technical advisoryA costed plan and a second opinion before you build.
+- AI automationTake the manual steps out of a process.
+## Tell us what you need to build.
+A few lines are enough. We’ll come back with questions, or a time to talk.
+Book a 30-minute callhello@beyondzenith.com.au
+
+---
+
 URL: https://beyondzenith.com.au/services/delivery-teams/
-Title: Software delivery teams in Australia · Beyond Zenith
+Title: Dedicated software development teams, Australia · Beyond Zenith
 
 Home / Services / Delivery teams
-# Software delivery teams for Australian businesses
-A dedicated team that builds and maintains your product. A senior lead in Australia runs it, and you can make it larger or smaller as the work changes. You see working software before each invoice. Based in Melbourne.
+# Software development teams for Australian businesses
+A dedicated development team that builds and maintains your product. A senior lead in Australia runs it, and you can make it larger or smaller as the work changes. You see working software before each invoice. Based in Melbourne.
 Start a conversationEmail hello@beyondzenith.com.au
 ## What you get
 ### One senior lead
@@ -141,7 +272,7 @@ Working software every month, shown in a demo before we send the invoice.
 Support, monitoring and improvements after go-live. The code and data stay yours.
 ## When a delivery team is a good fit
 You have a product to build or to keep improving, and you do not want to hire and manage a full engineering team yourself.
-A delivery team also suits a business with an existing product that needs more people for a period: a new feature set, a platform change, or work that your own team does not have time for.
+A delivery team also suits a business with an existing product that needs more people for a period: a new feature set, a platform change, or work that your own team does not have time for. For a new system with a defined scope, see custom software development.
 ## Why Beyond Zenith
 Our founder, Anastas Manojlovski, has led delivery teams of more than 25 engineers across Australia and Asia.
 Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir, on systems for emergency services, health departments and councils that had to work on the worst day of the year. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
@@ -155,17 +286,17 @@ Book a 30-minute callhello@beyondzenith.com.au
 ---
 
 URL: https://beyondzenith.com.au/services/data-platforms/
-Title: Data and integration platforms on AWS · Beyond Zenith
+Title: Data platforms and data lakes on AWS · Beyond Zenith
 
 Home / Services / Data and integration platforms
-# Data and integration platforms for Australian businesses
+# Data platforms and data lakes on AWS for Australian businesses
 We connect the systems you already run, so your data is in one place that you own and can use. The platform is built on AWS, as code, and is ready for AI from day one. Based in Melbourne.
 Start a conversationEmail hello@beyondzenith.com.au
 ## What you get
 ### Your systems connected
 We connect the systems that your business already uses, so data moves between them and people stop copying it by hand.
 ### One view across every system
-Your data is in one place, so your reports and decisions use the same numbers.
+Your data is in one place, usually a data lake in your own AWS account, so your reports and decisions use the same numbers.
 ### Built on AWS, as code
 The platform runs on AWS, and every part of it is defined as code. You can see it, review it and build it again.
 ### Yours to keep
@@ -185,7 +316,7 @@ Working software every month, shown in a demo before we send the invoice.
 Support, monitoring and improvements after go-live. The code and data stay yours.
 ## When a data platform is a good fit
 Your data is in many systems, and nobody can see all of it in one place.
-Typical signs: people export spreadsheets to combine data by hand, different reports give different numbers, or you want to use AI but your data is not ready for it.
+Typical signs: people export spreadsheets to combine data by hand, different reports give different numbers, or you want to use AI but your data is not ready for it. How to build a single source of truth
 ## Why Beyond Zenith
 Since 2021, our teams have delivered cloud, data and AI platforms for Australian businesses, in insurance, financial services, and freight and logistics.
 Our founder, Anastas Manojlovski, has run partner programmes with AWS, Anthropic and OpenAI, and led solution architecture across Australia and New Zealand for nine years at Whispir.
@@ -199,17 +330,19 @@ Book a 30-minute callhello@beyondzenith.com.au
 ---
 
 URL: https://beyondzenith.com.au/services/technical-advisory/
-Title: Technical advisory and software architecture · Beyond Zenith
+Title: Fractional CTO and technical advisory · Beyond Zenith
 
 Home / Services / Technical advisory
-# Technical advisory before you commit to a large build
-Architecture, delivery planning and an honest second opinion. Discovery has a fixed price, you keep the written plan, and if we then build it, we credit the fee. Based in Melbourne.
+# Fractional CTO and technical advisory for Australian businesses
+A part-time CTO, or an honest second opinion before you commit to a large build. Discovery has a fixed price, you keep the written plan, and if we then build it, we credit the fee. Based in Melbourne.
 Start a conversationEmail hello@beyondzenith.com.au
 ## What you get
 ### Fixed-price discovery
 You know the cost of the discovery before it starts.
 ### A written plan you keep
 You get the architecture and a costed plan with monthly milestones in writing. The plan is yours, whoever builds it.
+### A fractional CTO
+Regular advice from one day a month, or a part-time virtual CTO who works with your team on architecture, suppliers and priorities.
 ### An honest second opinion
 We tell you what we think of a plan, an architecture or a build that is already in progress, including the parts that you may not want to hear.
 ### Fee credited if we build it
@@ -225,7 +358,7 @@ The architecture, the risks, and a costed plan with monthly milestones, in writi
 Use the plan with your own team, with another supplier, or with us. If you choose us, we credit the discovery fee.
 ## When advisory is a good fit
 You are about to approve a large build and you want an independent view first.
-Advisory also helps when a project is late or over budget and you want to know why, or when you must choose between suppliers, platforms or architectures.
+Advisory also helps when a project is late or over budget and you want to know why, or when you must choose between suppliers, platforms or architectures. If the decision is to build, see how we run custom software development.
 ## Why Beyond Zenith
 Our founder, Anastas Manojlovski, led solution architecture across Australia and New Zealand for nine years at Whispir.
 That work was with emergency services, health departments and councils, on systems that had to work on the worst day of the year. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
@@ -659,7 +792,7 @@ Book a 30-minute callhello@beyondzenith.com.au
 ---
 
 URL: https://beyondzenith.com.au/services/ai-consulting/
-Title: AI consulting in Melbourne · Beyond Zenith
+Title: AI consulting in Melbourne and across Australia · Beyond Zenith
 
 Home / Services / AI consulting
 # AI consulting in Melbourne that gets to production
@@ -672,6 +805,8 @@ A fixed-price discovery finds the first use case that is worth building, and giv
 In two weeks, a readiness review measures accuracy, security, cost and compliance, and gives you a fix plan. About the Claude readiness review
 ### Our data isn’t ready
 We connect your systems, so that your data is in one place that AI tools can use. About data platforms
+### Manual work takes too long
+We automate the steps that software can do safely, and keep a person on the decisions that need one. About AI automation
 ### We need people to build it
 A dedicated team builds the AI feature into your product and supports it after go-live. About delivery teams
 ## How we work with AI
@@ -684,7 +819,7 @@ When your data must stay in your own AWS account, we use Claude on Amazon Bedroc
 ## Our work
 For an Australian insurance broker, we are building one source of truth for client data.
 It joins client records across the broker’s systems, and it is the base for the broker’s AI work. More about our insurance work
-## AI consulting in Melbourne
+## AI consultants in Melbourne, working across Australia
 We are based in Melbourne. We meet you in person for the discovery session and the main reviews. We also work with teams across Australia, with developers working Australian business hours.
 ## Why Beyond Zenith
 Our founder, Anastas Manojlovski, has run partner programmes with AWS, Anthropic and OpenAI.
@@ -893,7 +1028,7 @@ Before every launch Risk assessment, customer impact assessment, pre-launch chec
 You do not need all of this on day one. A one-page AI register, named owners, a list of approved tools and clear data rules are enough to start. They also unblock your teams, because the rules are clear.
 ## Want a head start?
 We help mid-sized financial services businesses set up lean AI governance and validation frameworks, before they launch customer-facing AI. We start from our own templates and fit them to your size and your regulators. See how we work with financial services firms, including the controls that CPS 230 reviews ask suppliers for.
-Talk to us about a framework for your business. See also Claude for business: what to check before your prototype goes live. For an example in insurance broking, read AI for claims and renewals.
+Talk to us about a framework for your business. To see where approvals and logs fit in a working process, read about our AI automation work. See also Claude for business: what to check before your prototype goes live. For an example in insurance broking, read AI for claims and renewals.
 Sources: APRA, CPS 230 and CPS 234 (apra.gov.au/standards); consult.industry.gov.au/ai-mandatory-guardrails.
 Anastas Manojlovski
 Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
@@ -1028,7 +1163,7 @@ It stays in your own cloud account in Australia. With Claude on Amazon Bedrock a
 Possibly. From 10 December 2026, a privacy policy must describe computer programs that make or inform decisions that significantly affect people. Sorting emails is usually not that. Deciding priority or outcomes may be. Check with your adviser.
 ### How accurate is it?
 We do not promise a number before we test it. We measure accuracy on your own records during the build, and you decide what a person must still check.
-Want to test one flow on your own inbox? Talk to us. See also the Claude readiness review and software and data for insurance brokers.
+Want to test one flow on your own inbox? Talk to us. The same method works outside insurance, and our AI automation page shows the steps from first look to go-live. See also the Claude readiness review and software and data for insurance brokers.
 Sources: OAIC, “Guidance on privacy and the use of commercially available AI products”; OAIC, “New resources on transparency for use of AI and automated decision-making”; NIBA, Insurance Brokers Code of Practice; ASIC, INFO 253 (claims handling and settling); AWS, cross-Region inference in Australia; AWS, “Data protection – Amazon Bedrock”; AWS Security Blog, zero data retention on Amazon Bedrock.
 Anastas Manojlovski
 Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
@@ -1165,7 +1300,7 @@ Steadfast says some existing API integrations may need to be reviewed and update
 Usually not. The CRM gets a read copy of each client from the broking system, so your team sees the same details everywhere.
 ### Is Zapier or Make enough?
 For simple, low-risk flows, yes. For money and client data, use a connection that checks each step, logs it, and alerts a person when something fails.
-Want to see what your systems can share? Talk to us. See also what a broker system costs and data and integration platforms. If you want a team to run the connections after go-live, see delivery teams.
+Want to see what your systems can share? Talk to us. If staff still retype data after the systems are connected, see what AI automation can take off them. See also what a broker system costs and data and integration platforms. If you want a team to run the connections after go-live, see delivery teams.
 Sources: Steadfast Technologies, “Steadfast Apps FAQs”; Ebix Australia, WinBEAT; JAVLN Developer Portal; JAVLN, “Trust accounting and financial management for insurance brokers”; Xero Developer, “Limits”; Corporations Act 2001, Part 7.8 (general reference).
 Anastas Manojlovski
 Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
@@ -1260,7 +1395,7 @@ You do. It runs in your cloud account and the data stays yours.
 It can. Before we build, we write test questions with known answers, and we run them each month. For an AI tool you already have, a Claude readiness review measures its accuracy on your own data.
 ### How do we start?
 With a 2-week map. You get the job, the sources, a measure of how long the job takes today, the test questions and a fixed quote. Not sure where AI fits first? Start with AI consulting.
-Want a fixed quote for your first job? Talk to us. See also data and integration platforms and document AI and data for financial services.
+Want a fixed quote for your first job? Talk to us. Once the data is in one place, business process automation can take over the steps your team still does by hand. See also data and integration platforms and document AI and data for financial services.
 Anastas Manojlovski
 Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
 Anastas on LinkedIn
@@ -1293,7 +1428,7 @@ You keep your broking system. We connect it to your CRM, Xero and email, and bui
 - Good for: brokerages that are happy with their broking system, but lose time between systems.
 - Watch for: access to the broking system’s data. Some systems give a full API, some give exports only, and some limit access. We check this in the discovery session, before you commit.
 ### 3. Full custom build
-You build your own system, or a large part of one, for example a claims platform.
+You build your own system, or a large part of one, for example a claims platform. Our custom software development page shows how that kind of project runs, month by month.
 - Cost: see the table below. General Australian guides put large custom platforms at several hundred thousand dollars.
 - Good for: broker networks and firms whose workflow is their advantage, or who must stop depending on a third-party platform.
 - Watch for: you also own the support, the security and the updates. Budget for it every year.
@@ -1373,7 +1508,7 @@ Clients now ask how a supplier keeps their data safe while AI writes the code. O
 - The agent works from a short, clear spec.
 - The spec stays as a record of why the code does what it does.
 - Reviews get easier: reviewers check the code against the spec.
-If your team ships fast with AI but not always the right thing, talk to us. See also technical advisory and delivery teams. If you want help to choose which AI work to build first, see AI consulting.
+If your team ships fast with AI but not always the right thing, talk to us. It is also how we start custom software projects. See also technical advisory and delivery teams. If you want help to choose which AI work to build first, see AI consulting.
 Sources: GitHub Spec Kit README and GitHub blog (2 September 2025); OpenSpec README; kiro.dev; Birgitta Böckeler, "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl", martinfowler.com (15 October 2025).
 Anastas Manojlovski
 Managing Director, Beyond Zenith. Before Beyond Zenith, Anastas led solution architecture across Australia and New Zealand for nine years at Whispir. Since 2021, Anastas has built and led engineering teams that deliver cloud, data and AI platforms for Australian businesses.
