@@ -119,11 +119,11 @@ We find the process that costs your team the most time, automate the steps that 
 Start a conversationEmail hello@beyondzenith.com.au
 ## What we automate
 ### Document and invoice processing
-Forms, invoices, policies and reports arrive as PDFs and emails. AI reads them, pulls out the fields you need and marks the ones it is unsure about for a person to check.
+Supplier invoices for accounts payable, forms, policies and reports arrive as PDFs and emails. AI reads them, pulls out the fields you need and marks the ones it is unsure about for a person to check.
 ### Copying between systems
 When people type the same record into two systems, we connect the systems so that the data moves by itself. How we connect systems
-### Sorting and routing requests
-Incoming emails and requests go to the right person with the details already filled in.
+### Workflow automation
+Incoming emails and requests go to the right person with the details already filled in, and each approval starts the next step.
 ### Drafting replies and reports
 AI writes the first draft from your own records. Your team checks it and sends it.
 ## An example: proposals from four systems
@@ -198,7 +198,7 @@ Connections between the systems you keep, so that new software does not become o
 Document reading, search and drafting inside your own product, tested on your data. About AI consulting
 ## Build, buy or connect
 Buy a product when it covers most of what you need and you can live with its way of working.
-Connect your systems when each one does its job but the data does not move between them. Build when the process is what makes your business different, or when no product fits it. A worked example with costs, for insurance brokers
+Connect your systems when each one does its job but the data does not move between them. Build bespoke software when the process is what makes your business different, or when no product fits it. A worked example with costs, for insurance brokers
 ## How a project runs
 ### Discover
 Workshops to map your systems, your users and the problem that is worth solving first.
